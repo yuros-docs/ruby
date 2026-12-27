@@ -72,7 +72,7 @@ Tanda kurung membantu mengatur bagian operasi yang harus dihitung terlebih dahul
 
 ## Attribute
 | Attribute | Description |
-| --- | ---- |
+| --- | --- |
 | Data Type | Integer dan Float |
 | Integer | Angka tanpa desimal |
 | Float | Angka dengan desimal | 
