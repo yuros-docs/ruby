@@ -3,7 +3,7 @@ date: 2026-12-27
 title: Chapter 1 - Numbers
 group: Ruby
 sorts: 1
-terms: Ruby, Numbers, Integer, Float, Aritmetic, Mathematical Operations
+terms: programing
 owner: Ardita Indah Pramesti
 description: Membahas penggunaan angka dalam Ruby, jenis angka integer dan float, operatimatika, serta penggunaan tanda kurung dalam perhitungan. 
 ---
@@ -124,15 +124,19 @@ Chapter ini membahas materi tentang penggunaan angka dan operasi matematik dalam
 
 
 ## Technical Summary
-
+Ruby mendukung dua jenis angka, yaitu Integer dan Float. Keduanya dapat digunakan untuk melakukan operasi aaritmatika seperti penjumlahan, pengurangan, perkalian, dan pembagian. Tanda kurung juga dapat digunakan untuk mengatur urutan perhitungan. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Tipe data angka: Integer dan Float
+- Operasi aritmatika: [+], [-], [*], [/]
+- Perintah Output: puts
+- Ekstensi file: .rb
 
 
 ## Compability
-
+Operasi angka dan aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data Integer dan Float. 
 
 
 ## Reference
