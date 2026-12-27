@@ -59,20 +59,19 @@ Setelah selesai, periksa kembali instalasi dengan perintah [ruby -v]. Jika versi
 
 ## Example
 
-Conain of example of code
 
 ###  code snipet 1 - Menampilkan Teks
 Code: 
 > puts "Hello, World!"
 
-Ouput: 
+Output: 
 > Hello, World!
 
 ###  code snipet 2 - Menampilkan Nama
 Code: 
 > puts "My name is Ren"
 
-Ouput: 
+Output: 
 > My name is Ren
 
 ###  code snipet 3 - Menampilkan Informasi 
@@ -112,11 +111,18 @@ Ruby membutuhkan interpreter untuk menjalankan kode program, teks editor untuk m
 
 ## Spesifications
 
-Contain of information about technology spesification
+- Bahasa pemrograman: Ruby
+- Teks editor: Sublime Text atau TextEdit
+- Command line: Command Prompt atau Terminal
+- Format penyimpanan teks: Plain Text
+- Linux menggunakan perintah [configure], [make], dan [make install] untuk proses instlasi mandiri 
 
 ## Compability
 
-Contain of compability of subject to another technology, using table for this kind of informtion.
+Ruby dapat digunakan pada tiga sistem operasi:
+1. Windows menggunakan Command Prompt
+2. Macintosh menggunakan Terminal
+3. Linux menggunakan Terminal
 
 ## Reference
 
