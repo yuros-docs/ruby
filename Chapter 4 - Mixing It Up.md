@@ -104,7 +104,9 @@ Output:
 Dengan chomp, karakter Enter di akhir masukkan dihapus sehingga hasil tampilannya lebih rapi. 
 
 ## Attribute
+
 | Attribute | Description |
+| --- | --- |
 | Conversion | Proses mengubah tipe data |
 | to_s | Mengubah nilai menjadi string |
 | to_i | Mengubah nilai menjadi bilangan bulat |
