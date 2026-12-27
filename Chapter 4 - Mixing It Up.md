@@ -181,15 +181,22 @@ Chapter ini berfokus pada pembahasan konversi tipe data serta penggunaan input p
 
 
 ## Technical Summary
-
+Chapter 4 membahas cara menggabungkan berbagai jenis data dalam Ruby melalui metode konversi [to_s], [to_i], dan [to_f]. Selain itu, perintah [puts] digunakan untuk menampilkan nilai, [gets] untuk menerima masukan pengguna, serta [chomp] untuk menghapus karakter Enter di akhir masukan. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Tipe data: String, Integer, dan Float
+- Konversi ke String: to_s
+- Konversi ke Integer: to_i
+- Konversi ke Float: to_f
+- Perintah Output: puts
+- Perintah Input: gets
+- Pengolahan Input: chomp
 
 
 ## Compability
-
+Metode konversi, input, dan output merupakan bagian dari fitur dasar Ruby. Metoode tersebut dapat digunakan bersama variabel, string, dan operasi matematika dalam program Ruby. 
 
 
 ## Reference
