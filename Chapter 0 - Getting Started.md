@@ -44,27 +44,70 @@ Pengguna yang memiliki akses administrator dapat melakukan instalasi Ruby. Jika 
 Setelah selesai, periksa kembali instalasi dengan perintah [ruby -v]. Jika versi Ruby berhasil ditampilkan, berarti instalasi telah berhasil dan Ruby siap digunakan. 
 
 ## Attribute
-Contain attribute of documentation
+
+| Attribute | Description |  
+| --- | --- |
+| Programming Language | Ruby |
+| Interpreter | Ruby Interpreter |
+| Text Editor | Sublime Text dan TextEdit |
+| Command Line | Command Prompt dan Terminal |
+| Operating System | Windows, Macintosh, dan Linux |
+| File Format | Plain Text |
+| Installation | Melalui installer atau terminal |
+| File Extension | .rb |
+
+
 ## Example
 
 Conain of example of code
 
-###  code snipet 1
+###  code snipet 1 - Menampilkan Teks
+Code: 
+> puts "Hello, World!"
 
-###  code snipet 2
+Ouput: 
+> Hello, World!
 
-###  code snipet 3
+###  code snipet 2 - Menampilkan Nama
+Code: 
+> puts "My name is Ren"
 
-###  code snipet 4
+Ouput: 
+> My name is Ren
 
-###  code snipet 5
+###  code snipet 3 - Menampilkan Informasi 
+Code: 
+> puts "I am learning Ruby"  
+> puts "Ruby is easy to learn"
+
+Output:
+> I am learning Ruby   
+> Ruby is easy to learn
+
+###  code snipet 4 - Menjalankan Operasi Matematika
+Code: 
+> puts 20 + 5
+
+Output: 
+> 25
+
+###  code snipet 5 - Menampilkan Beberapa Informasi
+Code: 
+> puts "Programming Language: Ruby"  
+> puts "Material: Getting Started"  
+> puts "Status: Mulai Belajar"  
+
+Output: 
+> Programming Language: Ruby  
+> Material: Getting Started  
+> Status: Mulai Belajar 
+
 
 ## Security and Privacy
-
-Contain of information about security and privacy
+Chapter ini membahas materi tentang pengenalan bahasa pemrograman Ruby dan proses instalasinya. 
 
 ## Technical Summary
-Contain of information about tecnical things
+Ruby membutuhkan interpreter untuk menjalankan kode program, teks editor untuk menulis kode dan command line untuk mengeksekusinya. Ruby dapat dipasang dan digunakan di Windows, Macintosh, maupun Linux dengan prosedur instalasi yang berbeda. 
 
 
 ## Spesifications
@@ -77,6 +120,7 @@ Contain of compability of subject to another technology, using table for this ki
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
+- Pine, C. (2004). Chapter 0: Getting Started. In Learn to Program. https://pine.fm/LearnToProgram/chap_00.html
+
+
+
