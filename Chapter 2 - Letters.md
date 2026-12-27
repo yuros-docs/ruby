@@ -89,7 +89,7 @@ Karena garis miring terbalik tidak lolos daari 'd', tapi memang lolos sendiri, d
 ## Attribute
 
 | Attribute | Description |
-| --- | ---- |
+| --- | --- |
 | String | Kumpulan karakter |
 | Empty String | String tanpa karakter |
 | puts | Menampilkan string |
