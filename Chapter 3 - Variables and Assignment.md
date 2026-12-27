@@ -90,7 +90,7 @@ Ketika [var2 = var1] dijalankan, [var2] menerima nilai [8]. Saat nilai [var1] di
 
 ## Attribute
 | Attribute | Description |
-| --- | ---- |
+| --- | --- |
 | Variabel | Nama untuk menyimpan nilai |
 | Assignment | Proses memberikan nilai ke variabel |
 | String | Nilai berupa teks |
@@ -173,11 +173,15 @@ Chapter ini membahas variabel dan assignment dalam Ruby. Variabel digunakan untu
 
 ## Spesifications
 - Bahasa pemrograman: Ruby
-- K
+- Tipe data: Variables dan Assignment
+- Penugasan Nilai: =
+- Tipe nilai: String dan Integer
+- Perintah output: puts
+- Aturan nama variabel: Diawali huruf kecil dan dapat diikuti huruf atau angka
 
 
 ## Compability
-
+Variabel dapat digunakan bersama berbagai tipe data dan operasi dalam Ruby, sepeerti penggabungan string dan perhitungan matematika. Nilai variabel dapat digunakan kembali selama program berjalan. 
 
 
 ## Reference
