@@ -141,6 +141,6 @@ Operasi angka dan aritmatika dapat digunakan pada lingkungan Ruby yang mendukung
 
 ## Reference
 
-- Pine, C. (2004b). Chapter 1: Numbers. In Learn to Program. https://pine.fm/LearnToProgram/chap_01.html
+- Pine, C. (2004). Chapter 1: Numbers. In Learn to Program. https://pine.fm/LearnToProgram/chap_01.html
 
 
