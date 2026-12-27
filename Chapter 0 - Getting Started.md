@@ -1,15 +1,47 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "title"
-group: ""
-sorts: 1
+date: 2026-12-27
+title: Chapter 0 - Getting Started
+group: Ruby 
+sorts: 0
 terms: "programing"
-owner: your name
-description: "content description"
+owner: Ardita Indah Pramesti
+description: Pengenalan bahasa pemrograman Ruby, persiapan penggunaan, dan instalasi Ruby pada Windows, Macintosh, dan Linux. 
 ---
 
 ## General
-Contain  general explanation
+### 1. Pengenalan Ruby
+Ruby merupakan salah satu bahasa pemrograman yang mudah untuk dipahami dan digunakan, terutama bagi pemula yang ingin belajar pemrograman. Ketika menulis menggunakan bahasa manusia, hasil tulisan disebut sebagai teks, Sementara itu, ketika menulis menggunakan bahasa komputer, hasil tulisannya disebut kode. Kode ditampilkan dengan warna berbeda untuk membedakan,  angka akan ditampilkan dengan warna hijau, bagian yag perlu diketik akan ditampilkan dalam kotak bergaris, sedangkan hasil keluaran program akan ditampilkan dalam kotak warna abu-abu. 
+
+### 2. Instalasi Ruby di Windows
+Untuk menggunakan Ruby di Windows, pengguna perlu mengunduh Ruby terlebih dahulu melalui situs resmi. Setelah diunduh, jalankan program instalasi dan ikuti petunjuk yang tersedia. Pengguna dapat menggunakan lokasi instalaasi bawaan jika tidak memiliki kebutuhan khusus. 
+
+Untuk mulai memprogram, pengguna harus mampu menulis program dan untuk menjalankan program. Hal yang diperlukan untuk membuat dan menjalankan program:  
+- Teks editor untuk menulis kode program.  
+- Command line untuk menjalankan program.   
+Salah satu teks editor yang disarankan adalah Sublime Text. Pengguna disarankan untuk membuat folder penyimpanan agar semua program yang sudah dibuat tersimpan dalam satu tempat yang rapi.
+
+Command Prompt dapat dibuka melalui menu Accessories pada Start Menu. Beberapa perintah yang digunakan untuk mengelola folder, yaitu:  
+- [cd..] untuk berpindah folder sebelumnya.  
+- [cd foldername] untuk masuk ke folder tertentu.  
+- [dir /ad] untuk menampilkan daftar folder dalam direktori saat ini.   
+Setelah instalasi selesai, Ruby siap digunakan. 
+
+### 3. Instalasi Ruby di Macintosh
+Pada Mac OS X versi 10.2 (Jaguar) atau yang lebih baru, Ruby sudah tersedia di dalam sistem. Untuk menulis dan menjalankan program, pengguna memerlukan teks editor dan command line. Command line dapat diakses melalui aplikasi Terminal yang berada di folder Applications/Utilities. Pengguna bebas memilih teks editor yang nyaman digunakan, Sublime Text menjadi salah satu yang direkomendasikan. Jika menggunakan TextEdit, program harus disimpan dalam format teks biasa (*plain text*) agar kode daat dijalankan dengan benar. 
+
+### 4. Instalasi Ruby di Linux
+Pengguna perlu memeriksa terlebih dahulu apakah Ruby sudah terinstal dengan perintah [which ruby], jika tertulis seperti [/usr/bin/which: no ruby in (...)], maka pengguna perlu mengunduh Ruby terlebih dahulu. Untuk mengetahui versi Ruby uang digunakan, jalankan perintah [ruby -v]. Jika versinya sudah lama, pengguna dapat memperbarui. 
+
+Pengguna yang memiliki akses administrator dapat melakukan instalasi Ruby. Jika tidak memiliki akses, pengguna dapat meminta bantuan administrator sistem. Ruby juga dapat dipasang secara mandiri sehingga hanya dapt digunakan oleh akun pengguna sendiri, dengan langkah instalasi sebagai berikut:  
+1. Pindahkan file Ruby yang telah diunduh ke direktori sementara, misalnya $HOME/tmp.
+2. Ekstrak file menggunakan perintah tar zxvf ruby-1.6.7.tar.gz.
+3. Masuk ke direktori hasil ekstraksi dengan perintah cd ruby-1.6.7.
+4. Atur konfigurasi instalasi menggunakan ./configure --prefix=$HOME.
+5. Bangun Ruby Interpreter dengan perintah make.
+6. Pasang Ruby menggunakan perintah make install.
+7. Tambahkan direktori $HOME/bin ke command search path melalui pengaturan file $HOME/.bashrc.
+8. Keluar dan masuk kembali ke sistem agar perubahan diterapkan.  
+Setelah selesai, periksa kembali instalasi dengan perintah [ruby -v]. Jika versi Ruby berhasil ditampilkan, berarti instalasi telah berhasil dan Ruby siap digunakan. 
 
 ## Attribute
 Contain attribute of documentation
