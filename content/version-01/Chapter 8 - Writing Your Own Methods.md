@@ -10,7 +10,7 @@ description: "content description"
 
 ## General
 ### 1. Creating Methods
-Jika suatu program memiliki perintah yang sama di beberapa bagian, kita dapat membuat metode untuk menjalankan perintah tersebut. Dalam RUby, metode yang dapat digunakna adalah `def` dan diakhiri dengan `end`. 
+Jika suatu program memiliki perintah yang sama di beberapa bagian, kita dapat membuat metode untuk menjalankan perintah tersebut. Dalam Ruby, metode yang dapat digunakan adalah `def` dan diakhiri dengan `end`. 
 
 Contoh: 
 > def sayMoo  
@@ -189,7 +189,20 @@ Output:
 Metode `ask` kemudian digunakan untuk mengajukan beberapa pertanyaan. Nilai kembalian dari salah satu pertanyaan dapat disimpan ke dalam variabel `wetsBed` dan ditampilkan kembali pada akhir program. Dengan menggunakan meetode `ask`, program menjadi lebih singkat karena pertanyaan dapat dajukan berulang kali tanpa harus menulis ulang seluruh perintah. Selain itu, nilai kembalian metode dapat disimpan dan digunakan kembali dalam program. 
 
 ## Attribute
-
+| Attribute | Description |  
+| --- | --- |
+| Method |	Kumpulan perintah yang dapat dipanggil kembali |
+| def |	Membuat atau mendefinisikan metode |
+| end |	Mengakhiri definisi metode 
+| Parameter |	Nilai yang diberikan kepada metode |
+| Argument |	Nilai aktual yang diberikan ketika metode dipanggil |
+| Local | Variable	Variabel yang hanya berlaku dalam ruang lingkup tertentu |
+| Return | Value	Nilai yang dikembalikan oleh metode |
+| puts |	Menampilkan teks ke layar dan mengembalikan nil |
+| gets |	Menerima masukan pengguna |
+| ArgumentError |	Kesalahan akibat jumlah argumen tidak sesuai |
+| NameError |	Kesalahan ketika variabel atau metode tidak dikenali |
+| true dan false |	Nilai Boolean untuk menyatakan benar atau salah |
 
 ## Example
 
@@ -252,6 +265,7 @@ Output:
 > 25
 
 ## Security and Privacy
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada pembuatan metode, penggunaan parameter, variabel lokal, dan nilai kembalian 
 
 
 
