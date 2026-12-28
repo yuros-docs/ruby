@@ -120,7 +120,7 @@ Output:
 > 30
 
 ## Security and Privacy
-Chapter ini membahas materi tentang penggunaan angka dan operasi matematik dalam Ruby. 
+Chapter ini membahas materi tentang penggunaan angka dan operasi matematik dalam Ruby, tidak membahas keamanan dan privasi secara khusus.  
 
 
 ## Technical Summary
