@@ -99,3 +99,92 @@ Ketika `var2 = var1` dijalankan, `var2` menerima nilai `8`. Saat nilai `var1` di
 | puts | Perintah untuk menampilkan nilai |
 | var1, var2 | Contoh nama variabel |
 | Value | Nilai yang disimpan dalam variabel |
+
+
+## Example
+
+
+###  code snipet 1 - Menyimpan Nilai dalam Variabel
+Code: 
+> Name = 'Ren'  
+> puts name
+
+Output: 
+> Ren
+
+###  code snipet 2 - Menggunakan Variabel dalam Kalimat
+Code: 
+> Name = 'Ren'  
+> puts 'My name is ' + name'
+
+Output: 
+> My name is Ren
+
+###  code snipet 3 - Mengubah Nilai Variabel 
+Code: 
+> pet = 'cat'  
+> puts pet
+> 
+> pet = 'fox'  
+> puts pet
+
+Output: 
+> cat    
+> fox
+
+###  code snipet 4 - Menyimpan Angka dalam Variabel
+Code: 
+> var = 'Learning'  
+> puts var
+> 
+> var = 10 * (8 + 5)  
+> puts var
+
+Output: 
+> Learning  
+> 130
+
+###  code snipet 5 - Menyalin Nilai dari Variabel Nilai
+Code: 
+> var1 = 23  
+> var2 = var1  
+> puts var1  
+> puts var2  
+> 
+> puts ''
+> 
+> var1 = 'twenty-three'  
+> puts var1  
+> puts var2
+
+Ouput: 
+> 23  
+> 23 
+> 
+> twenty-three  
+> 239
+
+## Security and Privacy
+Chapter ini membahas penggunaan variabel dan penyimpanan nilai dalam program Ruby, tidak membahas keamanan dan privasi secara khusus. 
+
+
+## Technical Summary
+Chapter ini membahas variabel dan assignment dalam Ruby. Variabel digunakan untuk menyimpan nilai agar dapat dipanggil kembali dalam program. Nilai variabel dapat berupa string maupun angka, dapat diubah dengan memberikan  nilai baru, dan dapat disalin ke variabel lain tanpa membuat variabel tersebut mengikuti perubahan nilai pada variabel asal. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: Variables dan Assignment
+- Penugasan Nilai: =
+- Tipe nilai: String dan Integer
+- Perintah output: puts
+- Aturan nama variabel: Diawali huruf kecil dan dapat diikuti huruf atau angka
+
+
+## Compability
+Variabel dapat digunakan bersama berbagai tipe data dan operasi dalam Ruby, sepeerti penggabungan string dan perhitungan matematika. Nilai variabel dapat digunakan kembali selama program berjalan. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 3: Variables and Assignment. In Learn to Program. https://pine.fm/LearnToProgram/chap_03.html
