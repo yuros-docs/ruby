@@ -5,7 +5,7 @@ group: Ruby
 sorts: 6
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Membahas pengendalian alur program menggunakan perbandingan, percabangan, perulangan, dan operator logika untuk membuat program mengambil keputusan berdasarkan kondisi tertentu. 
 ---
 
 ## General
