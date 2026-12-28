@@ -231,4 +231,4 @@ Array dan Iterator merupakan fitur bawaan Ruby yang dapat digunakan langsung tan
 
 ## Reference
 
-- Pine, C. (2004h). Chapter 7: Arrays and Iterators. In Learn to Program. https://pine.fm/LearnToProgram/chap_07.html
+- Pine, C. (2004). Chapter 7: Arrays and Iterators. In Learn to Program. https://pine.fm/LearnToProgram/chap_07.html
