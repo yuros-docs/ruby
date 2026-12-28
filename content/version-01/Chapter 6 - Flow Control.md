@@ -321,4 +321,4 @@ Chapter 6 membahas *flow control* untuk mengatur jalannya program berdasarkan ko
 
 ## Reference
 
-- Pine, C. (2004g). Chapter 6: Flow Control. In Learn to Program. https://pine.fm/LearnToProgram/chap_06.html
+- Pine, C. (2004). Chapter 6: Flow Control. In Learn to Program. https://pine.fm/LearnToProgram/chap_06.html
