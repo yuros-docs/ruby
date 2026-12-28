@@ -205,3 +205,121 @@ Output:
 > false  
 
 Penggunakan `or` dalam program berbeda dengan penggunaan sehari-hari. Dalam Ruby, `or` bernilai benar jika salah satu atau kedua kondisi benar. 
+
+
+## Attribute
+| Attribute | Description |  
+| --- | --- |
+| Flow Control | Pengendalian alur program |
+| Comparison | Membandingkan dua nilai |
+| Boolean |	Nilai logika true dan false |
+| > |	Lebih besar dari |
+| < |	Lebih kecil dari |
+| >= |	Lebih besar atau sama dengan |
+| <=	| Lebih kecil atau sama dengan |
+| ==	| Sama dengan|
+| != |	Tidak sama dengan|
+| if |	Percabangan berdasarkan kondisi|
+| else |	Perintah alternatif ketika kondisi salah|
+| end |	Mengakhiri blok program|
+| while |	Menjalankan perulangan selama kondisi benar|
+| and |	Operator logika DAN|
+| or |	Operator logika ATAU|
+| not |	Membalikkan nilai logika|
+| # |	Menambahkan komentar|
+| DRY |	Prinsip menghindari pengulangan perintah|
+
+## Example
+
+
+###  code snipet 1 - Membandingkan Dua Angka
+Code: 
+> number1 = 20  
+> number2 = 10  
+> 
+> puts number1 > number2  
+> puts number1 == number2
+
+Output:
+> true  
+> false
+
+###  code snipet 2 - Menentukan Bilangan Positif atau Negatif
+Code:
+> number = -5  
+> 
+> if number >= 0  
+>    puts 'Positive number'  
+> else  
+>    puts 'Negative number'  
+> end
+
+###  code snipet 3 - Menentukan Kelulusan 
+Code: 
+> score = 85  
+> 
+> if score >= 75  
+>    puts 'You passed!'  
+> else  
+>    puts 'You failed!'  
+> end
+
+Output:
+> You passed!
+
+###  code snipet 4 - Perulangan Angka 1 sampai 5
+Code: 
+> number = 1  
+> 
+> while number <= 5  
+>    puts number  
+>    number = number + 1  
+> end
+
+Output:
+> 1  
+> 2  
+> 3  
+> 4  
+> 5
+
+###  code snipet 5 - Menggunakan Operator Logika
+Code: 
+> age = 25  
+> has_id = true  
+>  
+> if age >= 17 and has_id  
+>   puts 'You can enter.'  
+> else  
+>   puts 'You cannot enter.'  
+> end
+
+Output: 
+> You can enter.
+
+## Security and Privacy
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada pengendalian alur program melalui perbandingan, percabangan, perulangan, dan operator logika. 
+
+
+## Technical Summary
+Chapter 6 membahas *flow control* untuk mengatur jalannya program berdasarkan kondisi tertentu, meliputi oprator perbandingan yang menghasilkan nilai Boolean, percabangan menggunakan `if` dan `else`, perulangan menggunakan `while`, serta operator logika `and`, `or`, dan `not`, serta mengenalkan prinsip DRY untuk menghindari pengulangan perintah. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: Boolean, String, Integer
+- Nilai logika: true dan false
+- Operator perbandingan: `>`, `<`, `>=`, `<=`, `==`, `!=`
+- Percabangan: `if`, `else`, `end`
+- Perulangan: `while`
+- Operator logika: `and`, `or`, `not`
+- Komentar: `#`
+
+
+## Compability
+*flow control* merupakan bagian sintaks dasar Ruby. Percabangan, perulangan, dan operator logika dapt digunakan bersama variabel, tipe data, metode, serta operasi matematika untuk membangun program yang lebih interaktif dan dinamis. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 6: Flow Control. In Learn to Program. https://pine.fm/LearnToProgram/chap_06.html
