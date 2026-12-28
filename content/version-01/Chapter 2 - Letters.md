@@ -143,3 +143,28 @@ Code:
 Output:  
 > I'm studying
 
+## Security and Privacy
+Chapter ini membahas penggunaan string dan operasi karakter dalam Ruby, tidak membahas keamanan dan privasi secara khusus. 
+
+
+## Technical Summary
+Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat ditampilkan menggunakan [puts], digabungkna dengan operator [+], dan diulang menggunakan operator [*]. Bab ini juga menjelaskan perbedaan angka dengan string, kesalahan akibat operasi tipe data yang tidak sesuai, serta penggunaan backslash sebagai escape character. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: String dan Integer
+- Perintah output: puts
+- Operator penggabungan: +
+- Operator pengulangan: *
+- Escape character: \
+- Penanganan kesalahan: TypeError
+
+
+## Compability
+Materi ini menggunakan sintaks dasar Ruby untuk mengolah string dan angka. Operasi string dapat digunakan dalam program Ruby selama tipe data dan operator yang digunakan sesuai. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 2: Letters. In Learn to Program. https://pine.fm/LearnToProgram/chap_02.html
