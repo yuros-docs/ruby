@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27
+date: 2026-12-28
 title: Chapter 0 - Getting Started
 group: Ruby 
 sorts: 0
-terms: "programing"
+terms: Ruby, Programing, Installation
 owner: Ardita Indah Pramesti
 description: Pengenalan bahasa pemrograman Ruby, persiapan penggunaan, dan instalasi Ruby pada Windows, Macintosh, dan Linux. 
 ---
@@ -55,3 +55,74 @@ Setelah selesai, periksa kembali instalasi dengan perintah [ruby -v]. Jika versi
 | File Format | Plain Text |
 | Installation | Melalui installer atau terminal |
 | File Extension | .rb |
+
+## Example
+
+
+###  code snipet 1 - Menampilkan Teks
+Code: 
+> puts "Hello, World!"
+
+Output: 
+> Hello, World!
+
+###  code snipet 2 - Menampilkan Nama
+Code: 
+> puts "My name is Ren"
+
+Output: 
+> My name is Ren
+
+###  code snipet 3 - Menampilkan Informasi 
+Code: 
+> puts "I am learning Ruby"  
+> puts "Ruby is easy to learn"
+
+Output:
+> I am learning Ruby   
+> Ruby is easy to learn
+
+###  code snipet 4 - Menjalankan Operasi Matematika
+Code: 
+> puts 20 + 5
+
+Output: 
+> 25
+
+###  code snipet 5 - Menampilkan Beberapa Informasi
+Code: 
+> puts "Programming Language: Ruby"  
+> puts "Material: Getting Started"  
+> puts "Status: Mulai Belajar"  
+
+Output: 
+> Programming Language: Ruby  
+> Material: Getting Started  
+> Status: Mulai Belajar 
+
+
+## Security and Privacy
+Chapter ini membahas materi tentang pengenalan bahasa pemrograman Ruby dan proses instalasinya. 
+
+## Technical Summary
+Ruby membutuhkan interpreter untuk menjalankan kode program, teks editor untuk menulis kode dan command line untuk mengeksekusinya. Ruby dapat dipasang dan digunakan di Windows, Macintosh, maupun Linux dengan prosedur instalasi yang berbeda. 
+
+
+## Spesifications
+
+- Bahasa pemrograman: Ruby
+- Teks editor: Sublime Text atau TextEdit
+- Command line: Command Prompt atau Terminal
+- Format penyimpanan teks: Plain Text
+- Linux menggunakan perintah [configure], [make], dan [make install] untuk proses instlasi mandiri 
+
+## Compability
+
+Ruby dapat digunakan pada tiga sistem operasi:
+1. Windows menggunakan Command Prompt
+2. Macintosh menggunakan Terminal
+3. Linux menggunakan Terminal
+
+## Reference
+
+- Pine, C. (2004). Chapter 0: Getting Started. In Learn to Program. https://pine.fm/LearnToProgram/chap_00.html
