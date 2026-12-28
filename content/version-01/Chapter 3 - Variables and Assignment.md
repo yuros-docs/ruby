@@ -23,3 +23,79 @@ Output:
 > ...you can say that again...
 
 Nama variabel dapat terdiri dari huruf dan angka, tetapi karakter pertamanya harus berupa huruf kecil. 
+
+### 2. Variabel Menunjuk pada Nilai
+Variabel dapat dianggap sebagai penunjuk terhadap nilai yang disimpan. Ketika variabel digunakan, program akan mengambil nilai yang ditunjuk oleh variabel tersebut.  
+Contoh:  
+> name = 'Patricia Rosanna Jessica Mildred Oppenheimer'  
+> puts 'My name is ' + name + '.'  
+> puts 'Wow!  ' + name + ' is a really long name!'  
+
+Output: 
+> My name is Patricia Rosanna Jessica Mildred Oppenheimer.  
+> Wow!  Patricia Rosanna Jessica Mildred Oppenheimer is a really long name!
+
+Dengan variabel, kita tidak perlu menuliskan teks yang panjang berulang kali. 
+
+### 3. Mengubah Nilai Variabel
+Nilai yang disimpan dalam variabel dapat diganti kapan saja. Ketika variabel diberi nilai baru, nilai sebelumnya akan digantikan.  
+Contoh:  
+> composer = 'Mozart'  
+> puts composer + ' was "da bomb", in his day.'       
+> composer = 'Beethoven'  
+> puts 'But I prefer ' + composer + ', personally.'  
+
+Output: 
+> Mozart was "da bomb", in his day.  
+> But I prefer Beethoven, personally.  
+
+Ketika nilai variabel [composer] diubah, penggunaan berikutnya akan mengacu pada nilai yang baru. 
+
+### 4. Variabel Menyimpan Berbagai Jenis Nilai
+Contoh:
+> var = 'just another ' + 'string'  
+> puts var
+> 
+> var = 5 * (1+2)  
+> puts var
+
+Output: 
+> just another string  
+> 15
+
+Variabel dapat menyimpan nilai string maupun hasil operasi matematika. 
+
+### 5. Variabel dan Penyalinan Nilai 
+Variabel dapat diberi nilai dari variabel lain. Namun, variabel tersebut tidak secara langsung menunjuk pada variabel asal, melainkan menerima nilai yang sedang disimpan di dalamnya.  
+Contoh: 
+> var1 = 8  
+> var2 = var1  
+> puts var1  
+> puts var2  
+> 
+> puts ''  
+> 
+> var1 = 'eight'  
+> puts var1  
+> puts var2  
+
+Output: 
+> 8  
+> 8  
+> 
+> eight  
+> 8
+
+Ketika [var2 = var1] dijalankan, [var2] menerima nilai [8]. Saat nilai [var1] diubah menjadi ['eight'], nilai [var2] tetap [8] karena keduanya merupakan variabel yang berbeda. 
+
+## Attribute
+| Attribute | Description |
+| --- | --- |
+| Variabel | Nama untuk menyimpan nilai |
+| Assignment | Proses memberikan nilai ke variabel |
+| String | Nilai berupa teks |
+| Integer | Nilai berupa bilangan bulat |
+| = | Operator penugasan nilai |
+| puts | Perintah untuk menampilkan nilai |
+| var1, var2 | Contoh nama variabel |
+| Value | Nilai yang disimpan dalam variabel |
