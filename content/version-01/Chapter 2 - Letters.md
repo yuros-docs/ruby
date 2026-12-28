@@ -100,3 +100,70 @@ Karena garis miring terbalik tidak lolos daari 'd', tapi memang lolos sendiri, d
 | Apostrof (') | Pembatas string |
 | TypeError | Kesalahan akibat operasi tipe data yang tidak sesuai |
 
+## Example
+
+
+###  code snipet 1 - Menampilkan String
+Code: 
+> puts 'Nama saya adalah Ren.'  
+> puts 'Saya mahasiswa Ilmu Perpustakaan.'
+
+Output:  
+> Nama saya adalah Ren.  
+> Saya mahasiswa Ilmu Perpustakaan.
+
+###  code snipet 2 - Menggabungkan String
+Code: 
+> puts 'Saya sedang ' + 'belajar Ruby.'
+
+Output:  
+> Saya sedang belajar Ruby.
+
+###  code snipet 3 - Mengulang String
+Code: 
+> puts 'Ren ' * 3
+
+Output: 
+> Ren Ren Ren 
+
+###  code snipet 4 - Perbedaan Angka dan String
+Code: 
+> puts 30 + 10  
+> puts '30' + '10'  
+
+Output:  
+> 40
+> 3010
+
+###  code snipet 5 - Menggunakan Escape Character
+Code: 
+> puts 'I\'m studying'
+
+Output:  
+> I'm studying
+
+## Security and Privacy
+Chapter ini membahas penggunaan string dan operasi karakter dalam Ruby, tidak membahas keamanan dan privasi secara khusus. 
+
+
+## Technical Summary
+Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat ditampilkan menggunakan `puts`, digabungkna dengan operator `+`, dan diulang menggunakan operator `*`. Bab ini juga menjelaskan perbedaan angka dengan string, kesalahan akibat operasi tipe data yang tidak sesuai, serta penggunaan backslash sebagai escape character. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: String dan Integer
+- Perintah output: puts
+- Operator penggabungan: +
+- Operator pengulangan: *
+- Escape character: \
+- Penanganan kesalahan: TypeError
+
+
+## Compability
+Materi ini menggunakan sintaks dasar Ruby untuk mengolah string dan angka. Operasi string dapat digunakan dalam program Ruby selama tipe data dan operator yang digunakan sesuai. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 2: Letters. In Learn to Program. https://pine.fm/LearnToProgram/chap_02.html
