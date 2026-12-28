@@ -5,7 +5,7 @@ group: Ruby
 sorts: 10
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Membahas penggunaan block dan proc dalam Ruby, termasuk cara membuat, menjalankan, memberikan, dan mengembalikan proc serta mengukur e=waktu eksekusi program. 
 ---
 
 ## General
@@ -252,7 +252,22 @@ Output:
 Metode `profile` dapat mengukur waktu berbagai waktu berbagai bagian program tanpa harus menuliskan perintah pengukuran berulang kali. Cukup memasukkan kode yang ingin diukur ke dalam block.
 
 ## Attribute
-
+| Attribute | Description |  
+| --- | --- |
+| Block |	Kumpulan kode yang dijalankan sebagai satu bagian |
+| Proc |	Objek yang menyimpan block agar dapat digunakan kembali |
+| Proc.new |	Membuat objek proc |
+| call |	Menjalankan kode dalam proc |
+| Parameter |	Nilai yang diterima oleh block atau proc |
+| do...end |	Membatasi kumpulan perintah dalam block |
+| \| \|	| Menandai parameter block atau proc |
+| &	| Mengubah block menjadi proc agar dapat diterima sebagai parameter metode |
+| each |	Menjalankan block pada setiap elemen |
+| times |	Mengulang block berdasarkan jumlah tertentu |
+| inspect |	Menampilkan representasi objek dalam bentuk teks |
+| compose |	Menggabungkan dua proc menjadi proc baru |
+| Profiling |	Proses mengukur waktu eksekusi program |
+| Time.now |	Mengambil waktu saat ini |
 
 ## Example
 
@@ -339,19 +354,28 @@ Output:
 > Execution time: 0.000123 seconds
 
 ## Security and Privacy
-
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada penggunaan block dan proc untuk menjalankan serta mengelola kumpulan perintah dalam program Ruby.
 
 
 ## Technical Summary
-
+Chapter 10 membahas block dan proc sebagai cara untuk mengelompokkan serta menjalankan kode secara fleksibel. Proc dapat disimpan dalam variabel, menerima parameter, diberikan kepada metode, dan dikembalikan oleh metode. Block juga dapat diberikan secara langsung menggunakan `&`. Selain iu, block dapat dimanfaatkan untuk melakukan profiling atau mengukur waktu eksekusi program. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Konsep: Block dan Proc
+- Pembuatan proc: `Proc.new`
+- Pemanggilan proc: `call`
+- Parameter block: `\|parameter\|`
+- Konversi block: Tanda `&`
+- Pembatas block: `do...end`
+- Iterator: `each`, `times`
+- Pengukuran waktu: `Time.now`
+- Profiling: Menghitung durasi eksekusi program
 
 
 ## Compability
-
+Block dan proc merupakan fitur bawaan Ruby yang dapat digunakan tanpa memasang pustaka tambahan. Keudanya dapat digunakan bersama metode, iterator, array, dan kelas Ruby lainnya pada sistem operasi yang mendukung Ruby. 
 
 
 ## Reference
