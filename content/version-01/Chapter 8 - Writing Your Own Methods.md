@@ -5,7 +5,7 @@ group: Ruby
 sorts: 8
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Membahas cara membuat dan menggunakan metode sendiri dalam Ruby, termasuk penggunaan parameter, variabel lokal, serta nilai yang dikembalikan oleh metode. 
 ---
 
 ## General
@@ -112,7 +112,7 @@ Output:
 > mooooooo...mooooooo...  
 > yellow submarine  
 
-Metode tersebut menampilkan suara moo sesuai jumlah yang dimasukkan, metode menampilkan suara moo sebanyak dua kali dan mengembalikan teks [yellow submarine] untuk disimpan ke dalam variabel `x`. 
+Metode tersebut menampilkan suara moo sesuai jumlah yang dimasukkan, metode menampilkan suara moo sebanyak dua kali dan mengembalikan teks `yellow submarine` untuk disimpan ke dalam variabel `x`. 
 
 Nilai kembalian juga dapat digunakan dalam metode lain. Contohnya, metode `ask` dibuat untuk mengajukan pertanyaan dan mengembalikan nilai `true` jika pengguna menjawab `yes`, atau `false` jika menjawab `no`. Metode ini menggunakan perulangan `while` agar pertanyaan diulang sampai pengguna memberikan jawaban yang sesuai. 
 
@@ -271,15 +271,22 @@ Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada
 
 
 ## Technical Summary
-
+Chapter 8 membahas cara membuat metode sendiri menggunakan `def` dan `end`. Metode dapat menerima parameter, menggunakan variabel lokal, serta mengembalikan nilai setelah dijalankan. Penggunaan metode membantu mengurangi pengulangan kode dan membuat program lebih terstruktur. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Definisi metode: `def...end`
+- Parameter: Nilai yang diterima metode
+- Variabel: Variabel lokal
+- Nilai kembalian: Return value
+- Nilai boolean: `true` dan `false`
+- Penanganan kesalahan: `ArgumentError`, `NameError`
+- Perulangan: `while`
 
 
 ## Compability
-
+Metode merupakan fitur bawaan Ruby sehingga dapat digunakan langsung tanpa pustaka tambahan. Metode dapat dipanggil dalam berbagai program Ruby dan digunakan bersama fitur lain seperti variabel, array, serta perulangan. 
 
 
 ## Reference
