@@ -5,7 +5,7 @@ group: Ruby
 sorts: 9
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: Membahas kelas dan objek dalam Ruby, termasuk penggunaan kelas bawaan, pembuatan kelas sendiri, penambahan metode, serta penggunaan variabel instans. 
 ---
 
 ## General
@@ -203,7 +203,23 @@ Output:
 Metode `roll` langsung dipanggil agar dadu memiliki angka sejak awal. 
 
 ## Attribute
-
+| Attribute | Description |  
+| --- | --- |
+| Class |	Cetak biru untuk membuat objek |
+| Object |	Hasil atau instans dari suatu kelas |
+| new |	Membuat objek baru dari suatu kelas |
+| Time |	Kelas untuk merepresentasikan waktu | 
+| Time.mktime |	Membuat objek waktu berdasarkan tanggal dan waktu tertentu |
+| Hash |	Struktur data yang menyimpan pasangan kunci dan nilai |
+| Array |	Struktur data yang menyimpan kumpulan objek berdasarkan indeks |
+| Integer |	Kelas untuk bilangan bulat |
+| String	| Kelas untuk teks |
+| self |	Merujuk pada objek yang sedang menjalankan metode |
+| class |	Mendefinisikan atau membuka suatu kelas |
+| initialize |	Metode yang dijalankan otomatis ketika objek dibuat |
+| Instance Variable |	Variabel milik objek yang ditandai dengan @ |
+| rand |	Menghasilkan angka secara acak |
+| private |	Membatasi akses metode agar tidak dipanggil langsung dari luar objek |
 
 ## Example
 
@@ -211,7 +227,7 @@ Metode `roll` langsung dipanggil agar dadu memiliki angka sejak awal.
 ###  code snipet 1 - Membuat Kelas Sederhana
 Code: 
 > class Student  
->   def Introduce  
+>   def introduce  
 >       puts 'Hello, my name is Ren.'  
 >   end  
 > end  
@@ -256,10 +272,10 @@ Output:
 > Xiao
 
 
-###  code snipet 4 - Menggunakan Intialize
+###  code snipet 4 - Menggunakan Initialize
 Code: 
 > class Book  
->   def intialize title  
+>   def initialize title  
 >       @title = title  
 > end
 > 
@@ -294,19 +310,28 @@ Output:
 > 25
 
 ## Security and Privacy
-
+Terdapat konsep `private` yang dapat membatasi akses terhadap metode tertentu dalam suatu kelas. 
 
 
 ## Technical Summary
-
+Chapter 9 membahas konsep kelas dan objek dalam Ruby. Materi mencakup penggunaan kelas bawaan seperti `Time`, `Hash`, dan `Array`, penambahan metode pada kelas yang sudah tersedia, serta pembuatan kelas sendiri. Selain itu, terdapat pembahasan mengenai penggunaan variabel instansi untuk menyimpan data ibjek dan etode `initialize` untuk menentukan kondisi awal subjek. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Konsep pemrograman: Object-Oriented Programming (OOP)
+- Struktur data: Array dan Hash
+- Kelas bawaan: `String`, `Integer`, `Float`, `Array`, `Hash`, `Time`
+- Definisi kelas: `class...end`
+- Pembuatan objek: `new`
+- Metode inisialisasi: `initialize`
+- Varianel instans: Diawali simbol @
+- Referensi objek: `self`
+- Metode akses terbatas: `private`
 
 
 ## Compability
-
+Kelas merupakan fitur bawaan Ruby dan dapat digunakan pada berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux. Kelas juga dapat digunakan bersama fitur Ruby lainnya, seperti array, hash, metode, dan variabel. 
 
 
 ## Reference
