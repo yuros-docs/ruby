@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28
 title: Chapter 5 - More About Methods
 group: Ruby
 sorts: 5
@@ -199,15 +199,52 @@ Output:
 ## Example
 
 
-###  code snipet 1
+###  code snipet 1 - Membalik Teks (revense)
+Code: 
+> word = 'Programming'  
+> puts word.reverse
 
-###  code snipet 2
+Output: 
+> gnimmargorP
 
-###  code snipet 3
+###  code snipet 2 - Menghitung Jumlah Karakter (length)
+Code: 
+> name = 'Ruby Programming'  
+> puts name.length
 
-###  code snipet 4
+Output: 
+> 16
 
-###  code snipet 5
+###  code snipet 3 - Mengubah Huruf (upcase dan downcase)
+Code:
+> word = 'learn Ruby'  
+> 
+> puts word.upcase  
+> puts word.downcase
+
+Output:
+> LEARN RUBY  
+> learn ruby
+
+###  code snipet 4 - Menghitung Pangkat dan Sisa Pembagian
+Code:
+> puts 4**2  
+> puts 10%3  
+> puts (8-12).abs
+
+Output: 
+> 16  
+> 1  
+> 4
+
+###  code snipet 5 - Menghasilkan Angka Acak (rand)
+Code: 
+> puts rand (10)  
+> puts rand (100)
+
+Output:
+> 7  
+> 42
 
 ## Security and Privacy
 Chapter ini tidak secara khusus membahas keamanan dan privasi, pembahasan berfokus pada penggunaan metode untuk mengolah string, melakukan operasi matematika, dan menghasilkan angka acak.
@@ -228,9 +265,9 @@ Chapter 5 membahas berbagai metode dalam Ruby untuk mengolah teks dan angka, sep
 - Konstanta math: `Math: :PI`, `Math: :E`
 
 ## Compability
-
+Metode dalam bab ini merupakan fitr bawaan Ruby yang dapat digunakan pada objek string dan angka, metode tersebut dapat dikombinasikan dengan variabel, operasi matematika, serta perintah input dan output dalam program Ruby
 
 
 ## Reference
 
-- ref 1
+- Pine, C. (2004). Chapter 5: More About Methods. In Learn to Program. https://pine.fm/LearnToProgram/chap_05.html
