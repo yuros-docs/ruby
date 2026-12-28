@@ -27,3 +27,59 @@ Perintah [puts] digunakan untuk menampilkan hasil atau nilai ke layar.
 > 0.0
 
 Integer biasanya digunakan dalam perhitungan sehari-hari, sedangkan float lebih sering digunakan untuk perhitungan ilmiah, eksperimen fisika, dan grafik tiga dimensi. 
+
+### 2. Operasi Aritmatika Sederhana
+Ruby dapat digunakan untuk melakukan perhitungan matematika seperti kalkulator. Operator yang digunakan adalah + untuk penjumlahan, - untuk pengurangan, * untuk perkalian, dan / untuk pembagian.  
+Contoh penggunaan operasi aritmatika dengan float.  
+> puts 1.0 + 2.0  
+> puts 2.0 * 3.0  
+> puts 5.0 - 8.0  
+> puts 9.0 / 2.0  
+
+Output yang dihasilkan:  
+> 3.0  
+> 6.0  
+> -3.0  
+> 4.5  
+
+Spasi dalam kode tidak memengaruhi hasil, tetapi dapat membuat program lebih mudah dibaca.  
+
+Jika operasi yang sama dilakukan menggunakan integer:  
+> puts 1+2  
+> puts 2*3  
+> puts 5-8  
+> puts 9/2  
+
+Output yang dihasilkan:  
+> 3  
+> 6  
+> -3  
+> 4  
+
+Perbedaan terlihat pada pembagian 9/2. Jika menggunakan integer, hasilnya adalah 4, bukan 4.5, karena pembagian integer menghasilkan bilangan bulat dengan membuang bagian desimal. Pembagian integer berguna dalam situasi yang tidak dapat dibagi menjadi bagian pecahan. Contohnya, jika memilki uang 9 dolar dan harga satu tiket bioskop 2 dolar, maka jumlah tiket yang dapat dibeli adalah 4 tiket. 
+
+### 3. Penggunaan Tanda Kurung  
+Untuk membuat operasi matematika yang lebih kompleks, Ruby menyediakan tanda kurung () untuk menentukan perhitungan.  
+Contoh:  
+> puts 5 * (12-8) + -15  
+> puts 98 + (59872 / (13*8)) * -52
+
+Output yang dihasilkan:  
+> 5  
+> -29802
+
+Tanda kurung membantu mengatur bagian operasi yang harus dihitung terlebih dahulu.  
+
+## Attribute
+| Attribute | Description |
+| --- | --- |
+| Data Type | Integer dan Float |
+| Integer | Angka tanpa desimal |
+| Float | Angka dengan desimal | 
+| Addition | Operator + |
+| Subtraction | Operator - |
+| Multiplication | Operator * |
+| Division | Operator / |
+| Parentheses | Tanda Kurung () |
+| Output Command | puts |
+| File Extension | .rb |
