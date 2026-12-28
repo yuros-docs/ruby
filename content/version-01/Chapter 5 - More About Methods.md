@@ -174,3 +174,101 @@ Output:
 > 0.9999999999999999  
 > 2.0  
 > 1.618033988749895 
+
+
+## Attribute
+| Attribute | Description |
+| --- | --- |
+| Method | Perintah untuk melakukan tugas tertentu |
+| self | Objek tempat program sedang berjalan |
+| reverse | Membalik urutan karakter |
+| length | Menghitung jumlah karakter |
+| upcase | Mengubah huruf menjadi kapital |
+| downcase | Mengubah huruf menjadi kecil |
+| swapcase | Menukar huruf kapital dan kecil |
+| capitalize | Mengubah huruf pertama menjadi kapital |
+| canter | Mengatur teks rata tengah |
+| ljust | Mengatur teks rata kiri |
+| rjust | Mengatur teks rata kanan |
+| ** | Menghitung pangkat |
+| & | Menghitung sisa pembagian |
+| abs | Menghasilkan nilai absolut |
+| rand | Menghasilkan angka acak |
+| srand | Menentukan seed angka acak |
+| Math | Objek untuk operasi matematika |
+
+## Example
+
+
+###  code snipet 1 - Membalik Teks (revense)
+Code: 
+> word = 'Programming'  
+> puts word.reverse
+
+Output: 
+> gnimmargorP
+
+###  code snipet 2 - Menghitung Jumlah Karakter (length)
+Code: 
+> name = 'Ruby Programming'  
+> puts name.length
+
+Output: 
+> 16
+
+###  code snipet 3 - Mengubah Huruf (upcase dan downcase)
+Code:
+> word = 'learn Ruby'  
+> 
+> puts word.upcase  
+> puts word.downcase
+
+Output:
+> LEARN RUBY  
+> learn ruby
+
+###  code snipet 4 - Menghitung Pangkat dan Sisa Pembagian
+Code:
+> puts 4**2  
+> puts 10%3  
+> puts (8-12).abs
+
+Output: 
+> 16  
+> 1  
+> 4
+
+###  code snipet 5 - Menghasilkan Angka Acak (rand)
+Code: 
+> puts rand (10)  
+> puts rand (100)
+
+Output:
+> 7  
+> 42
+
+## Security and Privacy
+Chapter ini tidak secara khusus membahas keamanan dan privasi, pembahasan berfokus pada penggunaan metode untuk mengolah string, melakukan operasi matematika, dan menghasilkan angka acak.
+
+
+## Technical Summary
+Chapter 5 membahas berbagai metode dalam Ruby untuk mengolah teks dan angka, seperti `reverse`, `length`, `upcase`, dan `downcase` digunakan untuk memanipulasi teks. Metode pengaturan posisi teks, operator matematika tambahan, metode angka acak `rand` dan `srand`, sert objek `Math` untuk perhitungan matematika. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: String, Integer, dan Float
+- Metode sttring: `reverse`, `length`, `upcase`, `downcase`, `swapcase`, `capitalize`
+- Metode posisi teks: `center`, `ljust`, `rjust`
+- Operator matematika: `**`, `%`
+- Metode matematika: `abs`, `Math.sqrt`, ` Math.cos`, `Math.tan`, `Math.log`
+- Metode angka acak: `rand`, `srand`
+- Konstanta math: `Math: :PI`, `Math: :E`
+
+## Compability
+Metode dalam bab ini merupakan fitr bawaan Ruby yang dapat digunakan pada objek string dan angka, metode tersebut dapat dikombinasikan dengan variabel, operasi matematika, serta perintah input dan output dalam program Ruby
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 5: More About Methods. In Learn to Program. https://pine.fm/LearnToProgram/chap_05.html
