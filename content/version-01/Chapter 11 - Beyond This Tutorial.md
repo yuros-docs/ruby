@@ -154,11 +154,17 @@ Bab 11 ini memperkenalkan beberapa fitur dan sumber belajar lanjutan dalam Ruby,
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Interactive tool: IRB (Interactive Ruby)
+- Percabangan: `if`, `unless`
+- Perulangan: `while`
+- Block: `&block`, `block.call`, `yield`
+- Prinsip penulisan: TMTOWTDI
+- Sumber dokumentasi: Programming Ruby dan Ruby-Doc.org
 
 
 ## Compability
-
+Fitur dan sintaks yang dibahas merupakan bagian dari bahasa pemrograman Ruby. IRB dapat digunakan melalui lingkungan yang mendukung Ruby, seperti Windows, macOS, dan Linux.
 
 
 ## Reference
