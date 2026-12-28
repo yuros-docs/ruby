@@ -3,13 +3,13 @@ date: 2026-12-28
 title: Chapter 2 - Letters
 group: Ruby
 sorts: 2
-terms: Ruby, Numbers, Integer, Float, Arithmetic, Mathematical Operations
+terms: programing
 owner: Ardita Indah Pramesti
 description: Membahas string atau kumpulan karakter, operasi penggabungan dan pengulangan string, perbedaan angka dengan string, serta penggunaan escape character dalam Ruby.
 ---
 
 ## General
-Dalam pemrograman, kumpulan karakter disebut *string*. String tidak hanya terdiri dari huruf, tetapi juga dapat berisi tanda baca, angka, simbol, dan spasi. String terakhir merupakan *empty string*, yaitu string yang tidak berisi karakter apa pun. Untuk menampilkan string, kita perlu menggunakan perintah [puts].  
+Dalam pemrograman, kumpulan karakter disebut *string*. String tidak hanya terdiri dari huruf, tetapi juga dapat berisi tanda baca, angka, simbol, dan spasi. String terakhir merupakan *empty string*, yaitu string yang tidak berisi karakter apa pun. Untuk menampilkan string, kita perlu menggunakan perintah `puts`.  
 Contoh:  
 > puts 'Hello, world!'  
 > puts ''  
@@ -21,7 +21,7 @@ Output:
 > Good-bye.
 
 ### 1. Operasi String
-Selain angka, operasi sederhana juga dapat dilakukan pada string. Salah satunya adalah menggabungkan dua string menggunakan operator [+]. 
+Selain angka, operasi sederhana juga dapat dilakukan pada string. Salah satunya adalah menggabungkan dua string menggunakan operator `+`. 
 
 Contoh:  
 > puts 'I like ' + 'apple pie.'  
@@ -31,17 +31,17 @@ Output:
 > I like apple pie.  
 > I like apple pie.
 
-Selain digabungkan, string juga dapat diulang menggunkaan operator [*] dengan bilangan.  
+Selain digabungkan, string juga dapat diulang menggunkaan operator `*` dengan bilangan.  
 Contoh:  
 > puts 'blink ' * 4
 
 Output: 
 > blink blink blink blink 
 
-Operasi tersebut sama seperti penjumlahan berulang. Misalnya, ['moo' * 3] berarti menggabungkan string 'moo' sebanyak 3 kali. 
+Operasi tersebut sama seperti penjumlahan berulang. Misalnya, `'moo' * 3` berarti menggabungkan string 'moo' sebanyak 3 kali. 
 
 ### 2. Perbedaan 12 dan '12'
-Angka dan digit memiliki perbedaan. [12] merupakan bilangan, sedangkan ['12'] merupakan string yang terdiri dari dua karakter angka.  
+Angka dan digit memiliki perbedaan. `12` merupakan bilangan, sedangkan `'12'` merupakan string yang terdiri dari dua karakter angka.  
 Contoh:  
 > puts  12  +  12  
 > puts '12' + '12'  
@@ -68,7 +68,7 @@ Contoh lainnya:
 > puts 'Betty' + 12  
 > puts 'Fred' * 'John'  
 
-Operasi tersebut juga tidak dapat dilakukan karena tipe datanya tidak sesuai. Selain itu, urutan operasi juga berpengruh. Contohnya, ['pig' * 5] dapat dilakukan karena string diulang sebanyak lima kali. Namun, [5 * 'pig'] tidak dapat dilakukan. 
+Operasi tersebut juga tidak dapat dilakukan karena tipe datanya tidak sesuai. Selain itu, urutan operasi juga berpengruh. Contohnya, `'pig' * 5` dapat dilakukan karena string diulang sebanyak lima kali. Namun, `5 * 'pig'` tidak dapat dilakukan. 
 
 ### 4. Escape Character 
 Backslash adalah Escape Character karena digunkan untuk mempertahankan karakter tertentu agar tidak dianggap sebagai penutup string. Backslash juga dapat digunakan unutk menampilkan karakter backslash itu sendiri.  
@@ -148,7 +148,7 @@ Chapter ini membahas penggunaan string dan operasi karakter dalam Ruby, tidak me
 
 
 ## Technical Summary
-Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat ditampilkan menggunakan [puts], digabungkna dengan operator [+], dan diulang menggunakan operator [*]. Bab ini juga menjelaskan perbedaan angka dengan string, kesalahan akibat operasi tipe data yang tidak sesuai, serta penggunaan backslash sebagai escape character. 
+Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat ditampilkan menggunakan `puts`, digabungkna dengan operator `+`, dan diulang menggunakan operator `*`. Bab ini juga menjelaskan perbedaan angka dengan string, kesalahan akibat operasi tipe data yang tidak sesuai, serta penggunaan backslash sebagai escape character. 
 
 
 ## Spesifications
