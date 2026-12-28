@@ -122,3 +122,114 @@ Output:
 > 1
 
 `push` menambahkan dua elemen. Kemudian, `pop` mengambil dan menghapus elemen terakhir sehingga jumlah elemen array berkurang satu. 
+
+
+## Attribute
+| Attribute | Description |  
+| --- | --- |
+| Array |	Menyimpan beberapa objek dalam satu variabel |
+| Element |	Objek atau data yang terdapat dalam array |
+| Index |	Nomor posisi elemen yang dimulai dari 0 |
+| each |	Menjalankan perintah pada setiap elemen array |
+| times |	Mengulang perintah berdasarkan jumlah tertentu |
+| to_s |	Mengubah array menjadi string |
+| join |	Menggabungkan elemen array menjadi satu teks |
+| push |	Menambahkan elemen ke dalam array |
+| pop |	Mengambil dan menghapus elemen terakhir |
+| last |	Mengambil elemen terakhir tanpa menghapusnya |
+| length |	Menghitung jumlah elemen dalam array |
+| nil |	Nilai yang menunjukkan tidak adanya objek |
+| do...end |	Membatasi blok perintah yang dijalankan |
+
+## Example
+
+
+###  code snipet 1 - Membuat dan Menampilkan Array
+Code:
+> animals = ['cat', 'fox', 'rabbit']  
+> 
+> puts animals
+
+Output: 
+> Cat  
+> Fox  
+> Rabbit
+
+###  code snipet 2 - Mengambil Elemen Berdasarkan Indeks
+Code: 
+> names = ['Ren', 'Juan', 'Jun']
+> 
+> puts names[0]  
+> puts names[2]
+
+Output: 
+> Ren  
+> Jun
+
+###  code snipet 3 - Menggunakan Each
+Code: 
+> numbers = [1,2,3,4,5]
+> 
+> numbers.each do |number|  
+>       puts number 2  
+> end
+
+Output: 
+> 2  
+> 4  
+> 6  
+> 8  
+> 10 
+
+###  code snipet 4 - Menggabubngkan Array dengan `join`
+Code: 
+> hobbies = ['reading', 'singing', 'writing'] 
+> 
+> puts hobbies.join(',')
+
+Output: 
+> reading, singing, writing
+
+###  code snipet 5 - Menambahkan dan Menghapus Elemen
+Code: 
+> flowers = ['rose', 'sunflower']
+> 
+> flowers.push 'lily'  
+> puts flowers
+> 
+> flowers.pop  
+> puts flowers
+
+Outout: 
+> rose  
+> sunflower  
+> lily  
+> rose  
+> sunflower
+
+## Security and Privacy
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada penggunaan array dan iterator untuk mengelola data dalam program Ruby.  
+
+
+
+## Technical Summary
+Chapter 7 membahas array sebagai struktur data untuk menyimpan beberapa objek dalam satu variabel. Setiap elemen dapat diakses menggunakan indeks yang dimulai dari 0. Ruby menyediakan metode `each` dan `times` untuk melakukan pengulangan, serta `to_`, `join`, `push`, `pop`, `last`, dan `length` untuk mengolah elemen array. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Struktur data: Array
+- Indeks: Dimulai dari 0
+- Nilai kosong: `nil`
+- Iterator: `each`, `times`
+- Metode array: `to_`, `join`, `push`, `pop`, `last`, `length`
+- Blok perintah: `do...end`
+
+
+## Compability
+Array dan Iterator merupakan fitur bawaan Ruby yang dapat digunakan langsung tanpa memasang pustaka tambahan. Fitur ini dapat digunakan pafa berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux.
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 7: Arrays and Iterators. In Learn to Program. https://pine.fm/LearnToProgram/chap_07.html
