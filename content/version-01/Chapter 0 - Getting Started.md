@@ -102,7 +102,7 @@ Output:
 
 
 ## Security and Privacy
-Chapter ini membahas materi tentang pengenalan bahasa pemrograman Ruby dan proses instalasinya. 
+Chapter ini membahas materi tentang pengenalan bahasa pemrograman Ruby dan proses instalasinya, tidak membahas keamanan dan privasi secara khusus.  
 
 ## Technical Summary
 Ruby membutuhkan interpreter untuk menjalankan kode program, teks editor untuk menulis kode dan command line untuk mengeksekusinya. Ruby dapat dipasang dan digunakan di Windows, Macintosh, maupun Linux dengan prosedur instalasi yang berbeda. 
