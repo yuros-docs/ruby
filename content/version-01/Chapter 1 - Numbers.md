@@ -69,3 +69,76 @@ Output yang dihasilkan:
 > -29802
 
 Tanda kurung membantu mengatur bagian operasi yang harus dihitung terlebih dahulu.  
+
+## Attribute
+| Attribute | Description |
+| --- | --- |
+| Data Type | Integer dan Float |
+| Integer | Angka tanpa desimal |
+| Float | Angka dengan desimal | 
+| Addition | Operator + |
+| Subtraction | Operator - |
+| Multiplication | Operator * |
+| Division | Operator / |
+| Parentheses | Tanda Kurung () |
+| Output Command | puts |
+| File Extension | .rb |
+
+## Example
+
+###  code snipet 1 - Operasi Penjumlahan
+Code:  
+> puts 15 + 10  
+
+Output:
+> 25
+
+###  code snipet 2 - Operasi Pengurangan
+Code:  
+> puts 50 - 30  
+
+Output:
+> 20
+
+###  code snipet 3 - Operasi Perkalian 
+Code:  
+> puts 5 * 5 
+
+Output:
+> 25
+
+###  code snipet 4 - Operasi Pembagian
+> puts 100 / 2  
+
+Output:
+> 50
+
+###  code snipet 5 - Penggunaan Tanda Kurung
+> puts (10 + 5) * 2 
+
+Output:
+> 30
+
+## Security and Privacy
+Chapter ini membahas materi tentang penggunaan angka dan operasi matematik dalam Ruby, tidak membahas keamanan dan privasi secara khusus.  
+
+
+## Technical Summary
+Ruby mendukung dua jenis angka, yaitu Integer dan Float. Keduanya dapat digunakan untuk melakukan operasi aaritmatika seperti penjumlahan, pengurangan, perkalian, dan pembagian. Tanda kurung juga dapat digunakan untuk mengatur urutan perhitungan. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data angka: Integer dan Float
+- Operasi aritmatika: `+`, `-`, `*`, `/`
+- Perintah Output: puts
+- Ekstensi file: .rb
+
+
+## Compability
+Operasi angka dan aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data Integer dan Float. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 1: Numbers. In Learn to Program. https://pine.fm/LearnToProgram/chap_01.html
