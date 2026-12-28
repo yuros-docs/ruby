@@ -187,3 +187,101 @@ Output:
 > false  
 
 Metode `ask` kemudian digunakan untuk mengajukan beberapa pertanyaan. Nilai kembalian dari salah satu pertanyaan dapat disimpan ke dalam variabel `wetsBed` dan ditampilkan kembali pada akhir program. Dengan menggunakan meetode `ask`, program menjadi lebih singkat karena pertanyaan dapat dajukan berulang kali tanpa harus menulis ulang seluruh perintah. Selain itu, nilai kembalian metode dapat disimpan dan digunakan kembali dalam program. 
+
+
+## Attribute
+| Attribute | Description |  
+| --- | --- |
+| Method |	Kumpulan perintah yang dapat dipanggil kembali |
+| def |	Membuat atau mendefinisikan metode |
+| end |	Mengakhiri definisi metode 
+| Parameter |	Nilai yang diberikan kepada metode |
+| Argument |	Nilai aktual yang diberikan ketika metode dipanggil |
+| Local | Variable	Variabel yang hanya berlaku dalam ruang lingkup tertentu |
+| Return | Value	Nilai yang dikembalikan oleh metode |
+| puts |	Menampilkan teks ke layar dan mengembalikan nil |
+| gets |	Menerima masukan pengguna |
+| ArgumentError |	Kesalahan akibat jumlah argumen tidak sesuai |
+| NameError |	Kesalahan ketika variabel atau metode tidak dikenali |
+| true dan false |	Nilai Boolean untuk menyatakan benar atau salah |
+
+## Example
+
+
+###  code snipet 1 - Membuat Metode Sederhana
+Code: 
+> def sayHello  
+>   puts 'Hello, Ruby!'  
+> end 
+> 
+> sayHello
+
+Output: 
+> Hello, Ruby!
+
+###  code snipet 2 - Metode dengan Parameter
+Code: 
+> def greet name  
+>   puts 'Hello, ' + name + '!'  
+> end  
+> 
+> greet 'Ren"
+
+Output: 
+> Hello, Ren!
+
+###  code snipet 3 - Menghitug Luas Persegi
+Code: 
+> def squareArea side  
+>   side * side  
+> end  
+> 
+> puts squareArea 5
+
+Output: 
+> 25 
+
+###  code snipet 4 - Menggunakan Variabel Lokal
+Code: 
+> def doubleNumber number  
+>   result = number * 3  
+>   puts result  
+> end  
+> 
+> doubelNumber 9
+
+Output:
+> 27
+ 
+###  code snipet 5 - Mengembalikan Nilai dari Metode
+Code: 
+> def addNumbers a, b  
+>   a + b  
+> end
+> 
+> result = addNumbers 20 + 5  
+> puts result
+
+Output: 
+> 25
+
+## Security and Privacy
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada pembuatan metode, penggunaan parameter, variabel lokal, dan nilai kembalian 
+
+
+
+## Technical Summary
+
+
+
+## Spesifications
+
+
+
+## Compability
+
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 8: Writing Your Own Methods. In Learn to Program. https://pine.fm/LearnToProgram/chap_08.html
