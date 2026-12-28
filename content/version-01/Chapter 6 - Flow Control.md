@@ -207,7 +207,26 @@ Output:
 Penggunakan `or` dalam program berbeda dengan penggunaan sehari-hari. Dalam Ruby, `or` bernilai benar jika salah satu atau kedua kondisi benar. 
 
 ## Attribute
-
+| Attribute | Description |  
+| --- | --- |
+| Flow Control | Pengendalian alur program |
+| Comparison | Membandingkan dua nilai |
+| Boolean |	Nilai logika true dan false |
+| > |	Lebih besar dari |
+| < |	Lebih kecil dari |
+| >= |	Lebih besar atau sama dengan |
+| <=	| Lebih kecil atau sama dengan |
+| ==	| Sama dengan|
+| != |	Tidak sama dengan|
+| if |	Percabangan berdasarkan kondisi|
+| else |	Perintah alternatif ketika kondisi salah|
+| end |	Mengakhiri blok program|
+| while |	Menjalankan perulangan selama kondisi benar|
+| and |	Operator logika DAN|
+| or |	Operator logika ATAU|
+| not |	Membalikkan nilai logika|
+| # |	Menambahkan komentar|
+| DRY |	Prinsip menghindari pengulangan perintah|
 
 ## Example
 
@@ -278,19 +297,26 @@ Output:
 > You can enter.
 
 ## Security and Privacy
-
+Chapter ini tidak membahas tentang keamanan dan privasi, melainkan berfokus pada pengendalian alur program melalui perbandingan, percabangan, perulangan, dan operator logika. 
 
 
 ## Technical Summary
-
+Chapter 6 membahas *flow control* untuk mengatur jalannya program berdasarkan kondisi tertentu, meliputi oprator perbandingan yang menghasilkan nilai Boolean, percabangan menggunakan `if` dan `else`, perulangan menggunakan `while`, serta operator logika `and`, `or`, dan `not`, serta mengenalkan prinsip DRY untuk menghindari pengulangan perintah. 
 
 
 ## Spesifications
-
+- Bahasa pemrograman: Ruby
+- Tipe data: Boolean, String, Integer
+- Nilai logika: true dan false
+- Operator perbandingan: `>`, `<`, `>=`, `<=`, `==`, `!=`
+- Percabangan: `if`, `else`, `end`
+- Perulangan: `while`
+- Operator logika: `and`, `or`, `not`
+- Komentar: `#`
 
 
 ## Compability
-
+*flow control* merupakan bagian sintaks dasar Ruby. Percabangan, perulangan, dan operator logika dapt digunakan bersama variabel, tipe data, metode, serta operasi matematika untuk membangun program yang lebih interaktif dan dinamis. 
 
 
 ## Reference
