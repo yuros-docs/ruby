@@ -3,17 +3,17 @@ date: 2026-12-28
 title: Chapter 4 - Mixing It Up
 group: Ruby
 sorts: 4
-terms: Ruby, Conversion, to_s, to_i, to_f, puts, gets, chomp
+terms: programing
 owner: Ardita Indah Pramesti
-description: Membahas cara menggabungkan dan mengolah berbagai jenis data dalam Ruby, termasuk konversi angka dan teks, penggunaan input pengguna, serta penghapusan karakter Enter menggunakan [chomp].
+description: Membahas cara menggabungkan dan mengolah berbagai jenis data dalam Ruby, termasuk konversi angka dan teks, penggunaan input pengguna, serta penghapusan karakter Enter menggunakan `chomp`.
 ---
 
 ## General
 ### 1. Conversions
 Ruby tidak dapat langsung menjumlahkan angka dengan teks karena memiliki jenis data berbeda. Untuk mengatasinya, Ruby menyediakan metode konversi:  
-    - to_s : mengubah nilai menjadi teks  
-    - to_i : mengubah nilai menjadi bilangan bulat   
-    - to_f : mengubah nilai menjadi bilangan desimal. 
+    - `to_s` : mengubah nilai menjadi teks  
+    - `to_i` : mengubah nilai menjadi bilangan bulat   
+    - `to_f` : mengubah nilai menjadi bilangan desimal. 
 
 Contoh:
 > var1 = 2  
@@ -51,10 +51,10 @@ Output:
 > stringy  
 > 3
 
-to_i mengambil angka yang terdapat di awal teks dan mengabaikan bagian yang tidak dikenali. Jika teks diawali huruf, hasil konversinya menjadi 0
+`to_i` mengambil angka yang terdapat di awal teks dan mengabaikan bagian yang tidak dikenali. Jika teks diawali huruf, hasil konversinya menjadi 0
 
 ### 2. Another Look at puts
-puts digunakan untuk menampilkan nilai ke layar. Sebelum menampilkan suatu objek, ruby secara otomatis menggunakan [to_s] untuk mengubahnya menjadi teks.  
+puts digunakan untuk menampilkan nilai ke layar. Sebelum menampilkan suatu objek, ruby secara otomatis menggunakan `to_s` untuk mengubahnya menjadi teks.  
 Contoh: 
 > puts 20  
 > puts 20.to_s  
@@ -66,12 +66,12 @@ Ouput:
 > 20  
 
 ### 3. The methods gets and chomp
-gets digunakan untuk menerima masukkan dari pengguna melalui keyboard. Hasilnya selalu berupa teks dan proses inoput berhenti ketika pengguna menekan Enter.   
+`gets` digunakan untuk menerima masukkan dari pengguna melalui keyboard. Hasilnya selalu berupa teks dan proses inoput berhenti ketika pengguna menekan Enter.   
 Contoh: 
 > puts gets  
 Jika pengguna memasukkan Is there an echo in here?, program akan menampilkan kembali teks tersebut.
 
-Metode gets juga dapat digunakan untuk membuat program interaktif.
+Metode `gets` juga dapat digunakan untuk membuat program interaktif.
 
 Contoh: 
 > puts 'Hello there, and what\'s your name?'  
@@ -87,7 +87,7 @@ Output:
 > Pleased to meet you, Chris  
 > .  :)  
 
-Namun, gets juga menyimpan karakter Enter di akhir masukkan. Untuk menghapusnya, gunakan metode chomp.  
+Namun, gets juga menyimpan karakter Enter di akhir masukkan. Untuk menghapusnya, gunakan metode `chomp`.  
 
 Contoh setelah menggunakan chomp: 
 > puts 'Hello there, and what\'s your name?'  
