@@ -9,7 +9,119 @@ description: "content description"
 ---
 
 ## General
+### 1. Arrays
+Array adalah daftar yang digunakan untuk menyimpan beberapa objek dalam sastu variebel. Setiap elemen dalam array memiliki nomor indeks yang dimulai dari angka 0.
 
+Code: 
+> names = ['Ada', 'Belle', 'Chris']  
+>   
+> puts names  
+> puts names[0]  
+> puts names[1]  
+> puts names[2]  
+> puts names[3]
+
+Output: 
+> Ada  
+> Belle  
+> Chris  
+> Ada  
+> Belle  
+> Chris
+
+`puts names` menampilkan seluruh isi array.`names [0]`, `names [1]`, dan `names [2]` digunakan untuk mengambil data berdasarkan indeks. Jika indeks yang diminta tidak tersedia, Ruby akan menghasilkan `nil`, yaitu nilai yang menunjukkan tidak adanya objek. Contohnya `names [3]` menghasilkan `nil` karena array tersebut hanya memiliki indeks [0, 1, dan 2]. 
+
+### 2. The Method Each
+Digunakan untuk menjalankan perintah pada setiap objek dalam array tanpa harus memanggil indeks satu per satu. 
+
+Contoh: 
+> languages = ['English', 'German', 'Ruby']  
+> 
+> languages.each do |lang|  
+>   puts 'I love ' + lang + '!'  
+>   puts 'Don\'t you?'  
+> end  
+> 
+> puts 'And let\'s hear it for C++!'  
+> puts '...'  
+
+Output:
+> I love English!  
+> Don't you?  
+> I love German!  
+> Don't you?  
+> I love Ruby!  
+> Don't you?  
+> And let's hear it for C++!  
+> ...
+
+Metode `each` disebut *iterator* karena menjalankan perintah secara berulang pada setiap elemen. Selain `each`, juga terdapat metode `times` yang digunakan untuk mengulang perintah berdasarkan jumlah tertentu yang menggunakan blok `do...end`. 
+
+Contoh: 
+> 3.times do  
+>   puts 'Hip-Hip-Hooray!'  
+> end
+
+Output:
+> Hip-Hip-Hooray!  
+> Hip-Hip-Hooray!  
+> Hip-Hip-Hooray!
+
+### 3. More Array Method
+Ruby memiliki berbagai metode untuk mengolah array. Beberapa metode bekerja seperti metode pada teks, tapi digunakan untuk mengolah elemen dalam array. 
+
+a. Metode `to_s` dan `join`  
+Contoh: 
+> foods = ['artichoke', 'brioche', 'caramel']  
+>   
+> puts foods  
+> puts  
+> puts foods.to_s  
+> puts  
+> puts foods.join(', ')  
+> puts  
+> puts foods.join('  :)  ') + '  8)'  
+>   
+> 200.times do  
+>   puts []  
+> end   
+
+Output:
+> artichoke  
+> brioche  
+> caramel  
+>   
+> ["artichoke", "brioche", "caramel"]  
+>   
+> artichoke, brioche, caramel  
+>   
+> artichoke  :)  brioche  :)  caramel  8)  
+
+`puts` menampilkan setiap elemen array pada abris berbeda. Ketika array kosong ditampilkan, tidak ada isi yang dicetak. 
+
+b. Metode `push`, `pop`, dan `last`  
+Contoh: 
+> favorites = []  
+> favorites.push 'raindrops on roses'  
+> favorites.push 'whiskey on kittens'  
+>   
+> puts favorites[0]  
+> puts favorites.last  
+> puts favorites.length  
+>   
+> puts favorites.pop  
+> puts favorites  
+> puts favorites.length  
+
+Output:
+> raindrops on roses  
+> whiskey on kittens  
+> 2  
+> whiskey on kittens  
+> raindrops on roses  
+> 1
+
+`push` menambahkan dua elemen. Kemudian, `pop` mengambil dan menghapus elemen terakhir sehingga jumlah elemen array berkurang satu. 
 
 ## Attribute
 
@@ -17,15 +129,68 @@ description: "content description"
 ## Example
 
 
-###  code snipet 1
+###  code snipet 1 - Membuat dan Menampilkan Array
+Code:
+> animals = ['cat', 'fox', 'rabbit']  
+> 
+> puts animals
 
-###  code snipet 2
+Output: 
+> Cat  
+> Fox  
+> Rabbit
 
-###  code snipet 3
+###  code snipet 2 - Mengambil Elemen Berdasarkan Indeks
+Code: 
+> names = ['Ren', 'Juan', 'Jun']
+> 
+> puts names[0]  
+> puts names[2]
 
-###  code snipet 4
+Output: 
+> Ren  
+> Jun
 
-###  code snipet 5
+###  code snipet 3 - Menggunakan Each
+Code: 
+> numbers = [1,2,3,4,5]
+> 
+> numbers.each do |number|  
+>       puts number 2  
+> end
+
+Output: 
+> 2  
+> 4  
+> 6  
+> 8  
+> 10 
+
+###  code snipet 4 - Menggabubngkan Array dengan `join`
+Code: 
+> hobbies = ['reading', 'singing', 'writing'] 
+> 
+> puts hobbies.join(',')
+
+Output: 
+> reading, singing, writing
+
+###  code snipet 5 - Menambahkan dan Menghapus Elemen
+Code: 
+> flowers = ['rose', 'sunflower']
+> 
+> flowers.push 'lily'  
+> puts flowers
+> 
+> flowers.pop  
+> puts flowers
+
+Outout: 
+> rose  
+> sunflower  
+> lily  
+> rose  
+> sunflower
 
 ## Security and Privacy
 
