@@ -102,3 +102,104 @@ Output:
 > Pleased to meet you, Chris.  :)
 
 Dengan chomp, karakter Enter di akhir masukkan dihapus sehingga hasil tampilannya lebih rapi. 
+
+
+## Attribute
+
+| Attribute | Description |
+| --- | --- |
+| Conversion | Proses mengubah tipe data |
+| to_s | Mengubah nilai menjadi string |
+| to_i | Mengubah nilai menjadi bilangan bulat |
+| to_f | Mengubah nilai menjadi bilangan desimal |
+| puts | Menampilkan nilai ke layar |
+| gets | Menerima masukan dari pengguna |
+| chomp | Menghapus karakter Enter di akhir masukan |
+| String | Tipe data berupa teks |
+| Integer | Tipe data bilangan bulat |
+| Float | Tipe data bilangan desimal |
+
+
+## Example
+
+
+###  code snipet 1 - Konversi Angka Menjadi Teks
+Code: 
+> number = 9  
+> text = 8
+> 
+> puts number.to_s + text
+
+Output: 
+> 98
+
+###  code snipet 2 - Konversi Teks Menjadi Angka
+Code:
+> number = '20'
+
+> puts number.to_i + 15
+
+Output: 
+> 35
+
+###  code snipet 3 - Konversi ke Bilangan Desimal
+Code:
+> number = '20'
+
+> puts number.to_i + 15
+
+Output: 
+> 35
+
+###  code snipet 4 - Meminta Nama Pengguna
+Code:
+> puts 'What is your name?'  
+> name = get.chomp
+> 
+> puts 'Hello, ' + name + '!'
+
+Output: 
+> what is your name?  
+> Ren  
+> Hello, Ren!
+
+###  code snipet 5 - Menambahkan Angka Favorit
+Code:
+> puts "what is your favorite number?'  
+> number = gets.chomp.to_i
+> 
+> new_number = number + 1
+> 
+> puts 'I think ' + new_number.to_s + ' is bigger and better favorite number.'
+
+Output: 
+> What is your favorite number?  
+> 7  
+> I think 8 is a bigger and better favorite number. 
+
+## Security and Privacy
+Chapter ini berfokus pada pembahasan konversi tipe data serta penggunaan input pengguna melalui `gets` dan `chomp`.
+
+
+## Technical Summary
+Chapter 4 membahas cara menggabungkan berbagai jenis data dalam Ruby melalui metode konversi `to_s`, `to_i`, dan `to_f`. Selain itu, perintah `puts` digunakan untuk menampilkan nilai, `gets` untuk menerima masukan pengguna, serta `chomp` untuk menghapus karakter Enter di akhir masukan. 
+
+
+## Spesifications
+- Bahasa pemrograman: Ruby
+- Tipe data: String, Integer, dan Float
+- Konversi ke String: to_s
+- Konversi ke Integer: to_i
+- Konversi ke Float: to_f
+- Perintah Output: puts
+- Perintah Input: gets
+- Pengolahan Input: chomp
+
+
+## Compability
+Metode konversi, input, dan output merupakan bagian dari fitur dasar Ruby. Metoode tersebut dapat digunakan bersama variabel, string, dan operasi matematika dalam program Ruby. 
+
+
+## Reference
+
+- Pine, C. (2004). Chapter 4: Mixing It Up. In Learn to Program. https://pine.fm/LearnToProgram/chap_04.html
