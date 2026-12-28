@@ -3,7 +3,7 @@ date: 2026-12-28
 title: Chapter 1 - Numbers
 group: Ruby
 sorts: 1
-terms: Ruby, Numbers, Integer, Float, Arithmetic, Mathematical Operations
+terms: programing
 owner: Ardita Indah Pramesti
 description: Membahas penggunaan angka dalam Ruby, jenis angka integer dan float, operatimatika, serta penggunaan tanda kurung dalam perhitungan. 
 ---
