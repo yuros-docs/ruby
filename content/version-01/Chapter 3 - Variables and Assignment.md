@@ -3,7 +3,7 @@ date: 2026-12-28
 title: Chapter 3 - Variables and Assignment
 group: Ruby
 sorts: 3
-terms: Ruby, Variables, Assignment, Value, String, Integer
+terms: programing
 owner: Ardita Indah Pramesti
 description: Membahas variabel sebagai tempat menyimpan nilai, penggunaan variabel dalam program, perubahan nilai, serta penyalinan nilai dari satu variabel ke variabel lainnya. 
 ---
@@ -12,7 +12,7 @@ description: Membahas variabel sebagai tempat menyimpan nilai, penggunaan variab
 Variabel merupakan nama yang digunakan untuk menyimpan suatu nilai agar dapat digunakan kembali dalam program. Proses menyimpan nilai ke dalam variabel disebut Assignment. 
 
 ### 1. Variables
-Ketika menggunakan [puts], Ruby akan menampilkan nilai yang diberikan. Namun, jika ingin menggunakan nilai tersebut kembali, kita dapat menyimpannya ke dalam sebuah variabel. Variabel merupakan nama yang digunakan untuk menyimpan suatu nilai. Nama variabel dapat terdiri dari huruf dan angka, tetapi harus diawali dengan huruf kecil.  
+Ketika menggunakan `puts`, Ruby akan menampilkan nilai yang diberikan. Namun, jika ingin menggunakan nilai tersebut kembali, kita dapat menyimpannya ke dalam sebuah variabel. Variabel merupakan nama yang digunakan untuk menyimpan suatu nilai. Nama variabel dapat terdiri dari huruf dan angka, tetapi harus diawali dengan huruf kecil.  
 Contoh:  
 > myString = '...you can say that again...'  
 > puts myString  
@@ -49,7 +49,7 @@ Output:
 > Mozart was "da bomb", in his day.  
 > But I prefer Beethoven, personally.  
 
-Ketika nilai variabel [composer] diubah, penggunaan berikutnya akan mengacu pada nilai yang baru. 
+Ketika nilai variabel `composer` diubah, penggunaan berikutnya akan mengacu pada nilai yang baru. 
 
 ### 4. Variabel Menyimpan Berbagai Jenis Nilai
 Contoh:
@@ -86,7 +86,7 @@ Output:
 > eight  
 > 8
 
-Ketika [var2 = var1] dijalankan, [var2] menerima nilai [8]. Saat nilai [var1] diubah menjadi ['eight'], nilai [var2] tetap [8] karena keduanya merupakan variabel yang berbeda. 
+Ketika `var2 = var1` dijalankan, `var2` menerima nilai `8`. Saat nilai `var1` diubah menjadi `'eight'`, nilai `var2` tetap `8` karena keduanya merupakan variabel yang berbeda. 
 
 ## Attribute
 | Attribute | Description |
