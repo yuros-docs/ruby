@@ -5,8 +5,9 @@ group: Ruby
 sorts: 7
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: "Membahas penggunaan array untuk menyimpan beberapa objek dalam satu variabel serta metode untuk mengakses, menampilkan, dan mengolah elemen array."
 ---
+
 
 ## General
 ### 1. Arrays
