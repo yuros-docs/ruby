@@ -146,7 +146,7 @@ Ruby mendukung dua jenis angka, yaitu Integer dan Float. Keduanya dapat digunaka
 | Aspect | Description |
 | --- | --- |
 | Ruby syntax | Materi penggabungan sintaks dasar bahasa pemrograman Ruby |
-| Data type and operation | Operasi angka dana aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data `Integer` dan `Float`
+| Data type and operation | Operasi angka dana aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data `Integer` dan `Float` |
 
 
 ## Reference
