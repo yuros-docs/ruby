@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:40:00+07:00
 title: Chapter 11 - Beyond This Tutorial
 group: Ruby
 sorts: 11
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: "content description"
+description: "Membahas fitur dan sumber belajar lanjutan Ruby, seperti IRB, Ruby-Talk, prinsip TMTOWTDI, serta penggunaan if, unless, while, dan yield dalam program."
 ---
 
 ## General
@@ -89,10 +89,11 @@ Keduanya memiliki fungsi yang sama, yaitu menjalankan block sebanyak dua kali. P
 
 ###  code snipet 1 - Menggunakan IRB 
 Code: 
+```
 > puts 23 + 13  
 > puts 23 - 7  
 > puts 8 * 9
-
+```
 Output: 
 > 36  
 > 16  
@@ -100,22 +101,25 @@ Output:
 
 ###  code snipet 2 - Menggunakan `if` satu baris
 Code: 
+```
 > age = 20  
 > puts 'You are an adult.' if age >= 18
-
+```
 Output: 
 > You are an adult. 
 
 ###  code snipet 3 - Menggunakan `unless` satu baris
 Code: 
+```
 > temperature = 25  
 > puts 'It is not cold.' unless temperature < 15
-
+```
 Output: 
 > It is not cold. 
 
 ###  code snipet 4 - Menggunakan `yield`
 Code: 
+```
 > def sayHello  
 >       yield  
 > end  
@@ -123,19 +127,20 @@ Code:
 > sayHello do  
 >       puts 'Hello, Ren!'  
 > end
-
+```
 Output: 
 > Hello, Ren!
 
 ###  code snipet 5 - Menggunakan `while`
 Code: 
+```
 > number = 1  
 > 
 > while number <= 5  
 >       puts number  
 >       number = number + 1  
 > end
-
+```
 Output: 
 > 1  
 > 2  
@@ -164,7 +169,9 @@ Bab 11 ini memperkenalkan beberapa fitur dan sumber belajar lanjutan dalam Ruby,
 
 
 ## Compability
-Fitur dan sintaks yang dibahas merupakan bagian dari bahasa pemrograman Ruby. IRB dapat digunakan melalui lingkungan yang mendukung Ruby, seperti Windows, macOS, dan Linux.
+| Aspect |	Description |
+| Ruby Features	| Fitur dan sintaks yang dibahas merupakan bagian dari bahasa pemrograman Ruby |
+| Operating System	| IRB dapat digunakan melalui lingkungan yang mendukung Ruby, seperti Windows, macOS, dan Linux |
 
 
 ## Reference
