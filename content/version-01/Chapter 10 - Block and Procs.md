@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:30:00+07:00
 title: Chapter 10 - Block and Procs
 group: Ruby
 sorts: 10
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas penggunaan block dan proc dalam Ruby, termasuk cara membuat, menjalankan, memberikan, dan mengembalikan proc serta mengukur e=waktu eksekusi program. 
+description: "Membahas penggunaan block dan proc dalam Ruby, termasuk cara membuat, menjalankan, memberikan, dan mengembalikan proc serta mengukur e=waktu eksekusi program." 
 ---
 
 ## General
@@ -274,28 +274,31 @@ Metode `profile` dapat mengukur waktu berbagai waktu berbagai bagian program tan
 
 ###  code snipet 1 - Membuat Procs Sederhana
 Code: 
+```
 > greeting = Proc.new do  
 >   puts 'Hello, world!'  
 > end
 >
 > greeting.call
-
+```
 Output: 
 > Hello, world!'
 
 ###  code snipet 2 - Proc dengan Parameter
 Code: 
+```
 > sayName = Proc.new do |name|  
 >   puts 'My name is ' + name  
 > end
 > 
 > sayName.call 'Ren'
-
+```
 Output: 
 > My name is Ren
 
 ###  code snipet 3 - Mengirim Proc ke Metode
 Code: 
+```
 > def runTask task  
 >   puts 'Starting task...'  
 >   task.call  
@@ -307,7 +310,7 @@ Code:
 > end  
 > 
 > runTask myTask
-
+```
 Output: 
 > Starting task...  
 > Learnign Ruby.  
@@ -315,12 +318,13 @@ Output:
 
 ###  code snipet 4 - Menjalankan Block pada Array
 Code: 
+```
 > numbers = [1, 2, 3, 4, 5]  
 > 
 > number.each do |number|  
 >   puts number * 2  
 > end 
-
+```
 Output: 
 > 2  
 > 4  
@@ -331,6 +335,7 @@ Output:
 
 ###  code snipet 5 - Mengukur Waktu Program 
 Code: 
+```
 > def profile &bloack  
 >   startTime = Time.now  
 >   block.call  
@@ -348,7 +353,7 @@ Code:
 > 
 >   puts 'Final number: ' + number.to_s  
 > end  
-
+```
 Output: 
 > Final number: 1000  
 > Execution time: 0.000123 seconds
@@ -375,7 +380,10 @@ Chapter 10 membahas block dan proc sebagai cara untuk mengelompokkan serta menja
 
 
 ## Compability
-Block dan proc merupakan fitur bawaan Ruby yang dapat digunakan tanpa memasang pustaka tambahan. Keudanya dapat digunakan bersama metode, iterator, array, dan kelas Ruby lainnya pada sistem operasi yang mendukung Ruby. 
+| Aspect |	Description |
+| Built-in Features	| Block dan proc merupakan fitur bawaan Ruby yang dapat digunakan tanpa memasang pustaka tambahan |
+| Other Features | Keduanya dapat digunakan bersama metode, iterator, array, dan kelas Ruby lainnya |
+| Operating System	| Fitur ini dapat digunakan pada sistem operasi yang mendukung Ruby |
 
 
 ## Reference
