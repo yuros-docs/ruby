@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:40:00+07:00
 title: Chapter 1 - Numbers
 group: Ruby
 sorts: 1
-terms: programing
+terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas penggunaan angka dalam Ruby, jenis angka integer dan float, operatimatika, serta penggunaan tanda kurung dalam perhitungan. 
+description: "Membahas penggunaan angka dalam Ruby, jenis angka integer dan float, operatimatika, serta penggunaan tanda kurung dalam perhitungan."
 ---
 
 ## General
@@ -88,34 +88,41 @@ Tanda kurung membantu mengatur bagian operasi yang harus dihitung terlebih dahul
 
 ###  code snipet 1 - Operasi Penjumlahan
 Code:  
+```
 > puts 15 + 10  
-
+```
 Output:
 > 25
 
 ###  code snipet 2 - Operasi Pengurangan
-Code:  
+Code:
+```
 > puts 50 - 30  
-
+```
 Output:
 > 20
 
 ###  code snipet 3 - Operasi Perkalian 
 Code:  
+```
 > puts 5 * 5 
-
+```
 Output:
 > 25
 
 ###  code snipet 4 - Operasi Pembagian
+Code:
+```
 > puts 100 / 2  
-
+```
 Output:
 > 50
 
 ###  code snipet 5 - Penggunaan Tanda Kurung
+Code:
+```
 > puts (10 + 5) * 2 
-
+```
 Output:
 > 30
 
@@ -128,11 +135,12 @@ Ruby mendukung dua jenis angka, yaitu Integer dan Float. Keduanya dapat digunaka
 
 
 ## Spesifications
-- Bahasa pemrograman: Ruby
-- Tipe data angka: Integer dan Float
-- Operasi aritmatika: `+`, `-`, `*`, `/`
-- Perintah Output: puts
-- Ekstensi file: .rb
+| Aspect	| Description |
+| Programming Language	| Ruby |
+| Number Data Types |	Integer dan Float |
+| Arithmetic Operations |	`+`, `-`, `*`, `/` |
+| Output Command |	`puts` |
+| File Extension	| `.rb` |
 
 
 ## Compability
