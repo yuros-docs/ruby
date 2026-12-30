@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:20:00+07:00
 title: Chapter 9 - Classes
 group: Ruby
 sorts: 9
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas kelas dan objek dalam Ruby, termasuk penggunaan kelas bawaan, pembuatan kelas sendiri, penambahan metode, serta penggunaan variabel instans. 
+description: "Membahas kelas dan objek dalam Ruby, termasuk penggunaan kelas bawaan, pembuatan kelas sendiri, penambahan metode, serta penggunaan variabel instans." 
 ---
 
 ## General
@@ -226,6 +226,7 @@ Metode `roll` langsung dipanggil agar dadu memiliki angka sejak awal.
 
 ###  code snipet 1 - Membuat Kelas Sederhana
 Code: 
+```
 > class Student  
 >   def introduce  
 >       puts 'Hello, my name is Ren.'  
@@ -234,12 +235,13 @@ Code:
 >
 > student = Student.new  
 > student.introduce
-
+```
 Outout: 
 > Hello, my name is Ren.
 
 ###  code snipet 2 - Membuat Metode dengan Parameter
-Code: 
+Code:
+```
 > class Greeting  
 >   def sayHello name  
 >       puts 'Hello, ' + name + '!'  
@@ -248,12 +250,13 @@ Code:
 > 
 > greeting = Greeting.new  
 > greeting.sayHello 'Ren'
-
+```
 Output: 
 > Hello, Ren!
 
 ###  code snipet 3 - Menggunakan Instance Varible
 Code: 
+```
 > class Cat  
 >   def setName name  
 >       @name = name  
@@ -267,13 +270,14 @@ Code:
 > cat = Cat.new  
 > cat.setName 'Xiao'  
 > cat.showName
-
+```
 Output: 
 > Xiao
 
 
 ###  code snipet 4 - Menggunakan Initialize
 Code: 
+```
 > class Book  
 >   def initialize title  
 >       @title = title  
@@ -286,13 +290,14 @@ Code:
 > 
 > book = Book.new 'Ruby Programming'  
 > book.showTitle
-
+```
 Output: 
 > Ruby Programming
 
 
 ###  code snipet 5 - Menggunakan Metode Private
 Code: 
+```
 > class Calculator  
 >   def calculate  
 >       puts add  
@@ -305,7 +310,7 @@ Code:
 > 
 > calculator = Calculator.new  
 > calculator.calculate
-
+```
 Output: 
 > 25
 
@@ -331,7 +336,10 @@ Chapter 9 membahas konsep kelas dan objek dalam Ruby. Materi mencakup penggunaan
 
 
 ## Compability
-Kelas merupakan fitur bawaan Ruby dan dapat digunakan pada berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux. Kelas juga dapat digunakan bersama fitur Ruby lainnya, seperti array, hash, metode, dan variabel. 
+| Aspect |	Description |
+| Built-in Features |	Kelas merupakan fitur bawaan Ruby yang dapat digunakan tanpa pustaka tambahan |
+| Operating System |	Kelas dapat digunakan pada berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux |
+| Other Features	| Kelas dapat digunakan bersama fitur Ruby lainnya, seperti array, hash, metode, dan variabel |
 
 
 ## Reference
