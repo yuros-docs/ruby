@@ -2,7 +2,7 @@
 date: 2026-12-28T08:30:00+07:00
 title: Chapter 0 - Getting Started
 group: Ruby 
-sorts: 0
+sorts: 1
 terms: Programing
 owner: Ardita Indah Pramesti
 description: "Pengenalan bahasa pemrograman Ruby, persiapan penggunaan, dan instalasi Ruby pada Windows, Macintosh, dan Linux."
