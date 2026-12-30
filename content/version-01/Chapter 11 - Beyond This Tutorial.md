@@ -170,6 +170,7 @@ Bab 11 ini memperkenalkan beberapa fitur dan sumber belajar lanjutan dalam Ruby,
 
 ## Compability
 | Aspect |	Description |
+| --- | --- |
 | Ruby Features	| Fitur dan sintaks yang dibahas merupakan bagian dari bahasa pemrograman Ruby |
 | Operating System	| IRB dapat digunakan melalui lingkungan yang mendukung Ruby, seperti Windows, macOS, dan Linux |
 
