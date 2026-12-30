@@ -326,6 +326,7 @@ Chapter 6 membahas *flow control* untuk mengatur jalannya program berdasarkan ko
 
 ## Compability
 | Aspect	| Description |
+| --- | --- |
 | Built-in Syntax |	Flow control merupakan bagian dari sintaks dasar Ruby |
 | Variables and Data Types	| Percabangan, perulangan, dan operator logika dapat digunakan bersama variabel dan tipe data |
 | Methods and Operations	| Fitur tersebut dapat digunakan bersama metode dan operasi matematika untuk membangun program yang lebih interaktif dan dinamis |
