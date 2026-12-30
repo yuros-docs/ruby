@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:50:00+07:00
 title: Chapter 4 - Mixing It Up
 group: Ruby
 sorts: 4
 terms: programing
 owner: Ardita Indah Pramesti
-description: Membahas cara menggabungkan dan mengolah berbagai jenis data dalam Ruby, termasuk konversi angka dan teks, penggunaan input pengguna, serta penghapusan karakter Enter menggunakan `chomp`.
+description: "Membahas cara menggabungkan dan mengolah berbagai jenis data dalam Ruby, termasuk konversi angka dan teks, penggunaan input pengguna, serta penghapusan karakter Enter menggunakan `chomp`."
 ---
 
 ## General
@@ -125,39 +125,43 @@ Dengan chomp, karakter Enter di akhir masukkan dihapus sehingga hasil tampilanny
 
 ###  code snipet 1 - Konversi Angka Menjadi Teks
 Code: 
+```
 > number = 9  
 > text = 8
 > 
 > puts number.to_s + text
-
+```
 Output: 
 > 98
 
 ###  code snipet 2 - Konversi Teks Menjadi Angka
 Code:
+```
 > number = '20'
-
+> 
 > puts number.to_i + 15
-
+```
 Output: 
 > 35
 
 ###  code snipet 3 - Konversi ke Bilangan Desimal
 Code:
+```
 > number = '20'
-
+>
 > puts number.to_i + 15
-
+```
 Output: 
 > 35
 
 ###  code snipet 4 - Meminta Nama Pengguna
 Code:
+```
 > puts 'What is your name?'  
 > name = get.chomp
 > 
 > puts 'Hello, ' + name + '!'
-
+```
 Output: 
 > what is your name?  
 > Ren  
@@ -165,13 +169,14 @@ Output:
 
 ###  code snipet 5 - Menambahkan Angka Favorit
 Code:
+```
 > puts "what is your favorite number?'  
 > number = gets.chomp.to_i
 > 
 > new_number = number + 1
 > 
 > puts 'I think ' + new_number.to_s + ' is bigger and better favorite number.'
-
+```
 Output: 
 > What is your favorite number?  
 > 7  
@@ -197,7 +202,9 @@ Chapter 4 membahas cara menggabungkan berbagai jenis data dalam Ruby melalui met
 
 
 ## Compability
-Metode konversi, input, dan output merupakan bagian dari fitur dasar Ruby. Metoode tersebut dapat digunakan bersama variabel, string, dan operasi matematika dalam program Ruby. 
+| Aspect	| Description |
+| Built-in Methods	| Metode konversi, input, dan output merupakan bagian dari fitur dasar Ruby |
+| Variables and Operations |	Metode tersebut dapat digunakan bersama variabel, string, dan operasi matematika dalam program Ruby |
 
 
 ## Reference
