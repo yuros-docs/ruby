@@ -292,6 +292,7 @@ Chapter 8 membahas cara membuat metode sendiri menggunakan `def` dan `end`. Meto
 
 ## Compability
 | Aspect |	Description |
+| --- | --- |
 | Built-in Features	| Metode merupakan fitur bawaan Ruby sehingga dapat digunakan tanpa pustaka tambahan |
 | Program Usage |	Metode dapat dipanggil dalam berbagai program Ruby |
 | Other Features	| Metode dapat digunakan bersama fitur lain seperti variabel, array, dan perulangan |
