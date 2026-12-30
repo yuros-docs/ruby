@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:00:00+07:00
 title: Chapter 6 - Flow Control
 group: Ruby
 sorts: 6
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas pengendalian alur program menggunakan perbandingan, percabangan, perulangan, dan operator logika untuk membuat program mengambil keputusan berdasarkan kondisi tertentu. 
+description: "Membahas pengendalian alur program menggunakan perbandingan, percabangan, perulangan, dan operator logika untuk membuat program mengambil keputusan berdasarkan kondisi tertentu" 
 ---
 
 ## General
@@ -234,18 +234,20 @@ Penggunakan `or` dalam program berbeda dengan penggunaan sehari-hari. Dalam Ruby
 
 ###  code snipet 1 - Membandingkan Dua Angka
 Code: 
+```
 > number1 = 20  
 > number2 = 10  
 > 
 > puts number1 > number2  
 > puts number1 == number2
-
+```
 Output:
 > true  
 > false
 
 ###  code snipet 2 - Menentukan Bilangan Positif atau Negatif
 Code:
+```
 > number = -5  
 > 
 > if number >= 0  
@@ -253,9 +255,13 @@ Code:
 > else  
 >    puts 'Negative number'  
 > end
+```
+Output:
+> Negative number
 
 ###  code snipet 3 - Menentukan Kelulusan 
 Code: 
+```
 > score = 85  
 > 
 > if score >= 75  
@@ -263,19 +269,20 @@ Code:
 > else  
 >    puts 'You failed!'  
 > end
-
+```
 Output:
 > You passed!
 
 ###  code snipet 4 - Perulangan Angka 1 sampai 5
 Code: 
+```
 > number = 1  
 > 
 > while number <= 5  
 >    puts number  
 >    number = number + 1  
 > end
-
+```
 Output:
 > 1  
 > 2  
@@ -285,6 +292,7 @@ Output:
 
 ###  code snipet 5 - Menggunakan Operator Logika
 Code: 
+```
 > age = 25  
 > has_id = true  
 >  
@@ -293,7 +301,7 @@ Code:
 > else  
 >   puts 'You cannot enter.'  
 > end
-
+```
 Output: 
 > You can enter.
 
@@ -317,7 +325,10 @@ Chapter 6 membahas *flow control* untuk mengatur jalannya program berdasarkan ko
 
 
 ## Compability
-*flow control* merupakan bagian sintaks dasar Ruby. Percabangan, perulangan, dan operator logika dapt digunakan bersama variabel, tipe data, metode, serta operasi matematika untuk membangun program yang lebih interaktif dan dinamis. 
+| Aspect	| Description |
+| Built-in Syntax |	Flow control merupakan bagian dari sintaks dasar Ruby |
+| Variables and Data Types	| Percabangan, perulangan, dan operator logika dapat digunakan bersama variabel dan tipe data |
+| Methods and Operations	| Fitur tersebut dapat digunakan bersama metode dan operasi matematika untuk membangun program yang lebih interaktif dan dinamis |
 
 
 ## Reference
