@@ -203,6 +203,7 @@ Chapter 4 membahas cara menggabungkan berbagai jenis data dalam Ruby melalui met
 
 ## Compability
 | Aspect	| Description |
+| --- | --- |
 | Built-in Methods	| Metode konversi, input, dan output merupakan bagian dari fitur dasar Ruby |
 | Variables and Operations |	Metode tersebut dapat digunakan bersama variabel, string, dan operasi matematika dalam program Ruby |
 
