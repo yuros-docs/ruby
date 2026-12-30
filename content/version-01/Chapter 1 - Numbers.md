@@ -135,17 +135,18 @@ Ruby mendukung dua jenis angka, yaitu Integer dan Float. Keduanya dapat digunaka
 
 
 ## Spesifications
-| Aspect	| Description |
-| --- | --- |
-| Programming Language	| Ruby |
-| Number Data Types |	Integer dan Float |
-| Arithmetic Operations |	`+`, `-`, `*`, `/` |
-| Output Command |	`puts` |
-| File Extension	| `.rb` |
+- Bahasa pemrograman: Ruby
+- Tipe data angka: Integer dan Float
+- Operator aritmatika: `+`, `-`, `*`, `/`
+- Perintah output: `puts`
+- Ekstensi file: `.rb`
 
 
 ## Compability
-Operasi angka dan aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data Integer dan Float. 
+| Aspect | Description |
+| --- | --- |
+| Ruby syntax | Materi penggabungan sintaks dasar bahasa pemrograman Ruby |
+| Data type and operation | Operasi angka dana aritmatika dapat digunakan pada lingkungan Ruby yang mendukung tipe data `Integer` dan `Float`
 
 
 ## Reference
