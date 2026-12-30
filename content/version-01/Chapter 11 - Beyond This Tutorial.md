@@ -2,7 +2,7 @@
 date: 2026-12-28T09:40:00+07:00
 title: Chapter 11 - Beyond This Tutorial
 group: Ruby
-sorts: 12
+sorts: 11
 terms: "programing"
 owner: Ardita Indah Pramesti
 description: "Membahas fitur dan sumber belajar lanjutan Ruby, seperti IRB, Ruby-Talk, prinsip TMTOWTDI, serta penggunaan if, unless, while, dan yield dalam program."
