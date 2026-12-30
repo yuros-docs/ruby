@@ -167,6 +167,7 @@ Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat d
 
 ## Compability
 | Aspect |	Description |
+| --- | --- |
 | Ruby Syntax	| Materi ini menggunakan sintaks dasar Ruby untuk mengolah string dan angka |
 | Data Types and Operators |	Operasi string dapat digunakan dalam program Ruby selama tipe data dan operator yang digunakan sesuai |
 
