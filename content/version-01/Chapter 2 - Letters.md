@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:40:00+07:00
 title: Chapter 2 - Letters
 group: Ruby
 sorts: 2
 terms: programing
 owner: Ardita Indah Pramesti
-description: Membahas string atau kumpulan karakter, operasi penggabungan dan pengulangan string, perbedaan angka dengan string, serta penggunaan escape character dalam Ruby.
+description: "Membahas string atau kumpulan karakter, operasi penggabungan dan pengulangan string, perbedaan angka dengan string, serta penggunaan escape character dalam Ruby."
 ---
 
 ## General
@@ -105,40 +105,45 @@ Karena garis miring terbalik tidak lolos daari 'd', tapi memang lolos sendiri, d
 
 ###  code snipet 1 - Menampilkan String
 Code: 
+```
 > puts 'Nama saya adalah Ren.'  
 > puts 'Saya mahasiswa Ilmu Perpustakaan.'
-
+```
 Output:  
 > Nama saya adalah Ren.  
 > Saya mahasiswa Ilmu Perpustakaan.
 
 ###  code snipet 2 - Menggabungkan String
 Code: 
+```
 > puts 'Saya sedang ' + 'belajar Ruby.'
-
+```
 Output:  
 > Saya sedang belajar Ruby.
 
 ###  code snipet 3 - Mengulang String
 Code: 
+```
 > puts 'Ren ' * 3
-
+```
 Output: 
 > Ren Ren Ren 
 
 ###  code snipet 4 - Perbedaan Angka dan String
 Code: 
+```
 > puts 30 + 10  
 > puts '30' + '10'  
-
+```
 Output:  
 > 40
 > 3010
 
 ###  code snipet 5 - Menggunakan Escape Character
 Code: 
+```
 > puts 'I\'m studying'
-
+```
 Output:  
 > I'm studying
 
@@ -161,8 +166,9 @@ Chapter ini membahas string sebagai kumpulan karakter dalam Ruby. String dapat d
 
 
 ## Compability
-Materi ini menggunakan sintaks dasar Ruby untuk mengolah string dan angka. Operasi string dapat digunakan dalam program Ruby selama tipe data dan operator yang digunakan sesuai. 
-
+| Aspect |	Description |
+| Ruby Syntax	| Materi ini menggunakan sintaks dasar Ruby untuk mengolah string dan angka |
+| Data Types and Operators |	Operasi string dapat digunakan dalam program Ruby selama tipe data dan operator yang digunakan sesuai |
 
 ## Reference
 
