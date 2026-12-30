@@ -5,7 +5,7 @@ group: Ruby
 sorts: 0
 terms: Programing
 owner: Ardita Indah Pramesti
-description: Pengenalan bahasa pemrograman Ruby, persiapan penggunaan, dan instalasi Ruby pada Windows, Macintosh, dan Linux. 
+description: "Pengenalan bahasa pemrograman Ruby, persiapan penggunaan, dan instalasi Ruby pada Windows, Macintosh, dan Linux."
 ---
 
 ## General
