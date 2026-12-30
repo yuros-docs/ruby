@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T13:48:20+07:00
 title: Chapter 7 - Arrays and Iterators
 group: Ruby
 sorts: 7
@@ -147,10 +147,11 @@ Output:
 
 ###  code snipet 1 - Membuat dan Menampilkan Array
 Code:
+```
 > animals = ['cat', 'fox', 'rabbit']  
 > 
 > puts animals
-
+```
 Output: 
 > Cat  
 > Fox  
@@ -158,23 +159,25 @@ Output:
 
 ###  code snipet 2 - Mengambil Elemen Berdasarkan Indeks
 Code: 
+```
 > names = ['Ren', 'Juan', 'Jun']
 > 
 > puts names[0]  
 > puts names[2]
-
+```
 Output: 
 > Ren  
 > Jun
 
 ###  code snipet 3 - Menggunakan Each
 Code: 
+```
 > numbers = [1,2,3,4,5]
 > 
 > numbers.each do |number|  
 >       puts number 2  
 > end
-
+```
 Output: 
 > 2  
 > 4  
@@ -184,15 +187,17 @@ Output:
 
 ###  code snipet 4 - Menggabubngkan Array dengan `join`
 Code: 
+```
 > hobbies = ['reading', 'singing', 'writing'] 
 > 
 > puts hobbies.join(',')
-
+```
 Output: 
 > reading, singing, writing
 
 ###  code snipet 5 - Menambahkan dan Menghapus Elemen
 Code: 
+```
 > flowers = ['rose', 'sunflower']
 > 
 > flowers.push 'lily'  
@@ -200,8 +205,8 @@ Code:
 > 
 > flowers.pop  
 > puts flowers
-
-Outout: 
+```
+Output: 
 > rose  
 > sunflower  
 > lily  
@@ -228,7 +233,10 @@ Chapter 7 membahas array sebagai struktur data untuk menyimpan beberapa objek da
 
 
 ## Compability
-Array dan Iterator merupakan fitur bawaan Ruby yang dapat digunakan langsung tanpa memasang pustaka tambahan. Fitur ini dapat digunakan pafa berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux.
+| Aspect | Description |
+| --- | --- |
+| Built-in Features | Array dan Iterator merupakan fitur bawaan Ruby yang dapat digunakan tanpa memasang pustaka tambahan |
+| Operating System | Fitur ini dapat digunakan pada berbagai sistem operasi yang mendukung Ruby, seperti Windows, masOc, dan Linux |
 
 
 ## Reference
