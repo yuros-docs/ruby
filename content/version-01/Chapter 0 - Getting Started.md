@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:30:00+07:00
 title: Chapter 0 - Getting Started
 group: Ruby 
 sorts: 0
@@ -61,40 +61,45 @@ Setelah selesai, periksa kembali instalasi dengan perintah `ruby -v`. Jika versi
 
 ###  code snipet 1 - Menampilkan Teks
 Code: 
+```
 > puts "Hello, World!"
-
+```
 Output: 
 > Hello, World!
 
 ###  code snipet 2 - Menampilkan Nama
 Code: 
+```
 > puts "My name is Ren"
-
+```
 Output: 
 > My name is Ren
 
 ###  code snipet 3 - Menampilkan Informasi 
 Code: 
+```
 > puts "I am learning Ruby"  
 > puts "Ruby is easy to learn"
-
+```
 Output:
 > I am learning Ruby   
 > Ruby is easy to learn
 
 ###  code snipet 4 - Menjalankan Operasi Matematika
 Code: 
+```
 > puts 20 + 5
-
+```
 Output: 
 > 25
 
 ###  code snipet 5 - Menampilkan Beberapa Informasi
 Code: 
+```
 > puts "Programming Language: Ruby"  
 > puts "Material: Getting Started"  
 > puts "Status: Mulai Belajar"  
-
+```
 Output: 
 > Programming Language: Ruby  
 > Material: Getting Started  
@@ -118,10 +123,11 @@ Ruby membutuhkan interpreter untuk menjalankan kode program, teks editor untuk m
 
 ## Compability
 
-Ruby dapat digunakan pada tiga sistem operasi:
-1. Windows menggunakan Command Prompt
-2. Macintosh menggunakan Terminal
-3. Linux menggunakan Terminal
+| Aspect | Description |
+| --- | --- |
+| Windows |	Ruby dapat dijalankan menggunakan Command Prompt |
+| Macintosh (macOS) |	Ruby dapat dijalankan menggunakan Terminal |
+| Linux	| Ruby dapat dijalankan menggunakan Terminal |
 
 ## Reference
 
