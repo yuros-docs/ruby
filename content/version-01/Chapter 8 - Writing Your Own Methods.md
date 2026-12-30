@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:10:00+07:00
 title: Chapter 8 - Writing Your Own Methods
 group: Ruby
 sorts: 8
 terms: "programing"
 owner: Ardita Indah Pramesti
-description: Membahas cara membuat dan menggunakan metode sendiri dalam Ruby, termasuk penggunaan parameter, variabel lokal, serta nilai yang dikembalikan oleh metode. 
+description: "Membahas cara membuat dan menggunakan metode sendiri dalam Ruby, termasuk penggunaan parameter, variabel lokal, serta nilai yang dikembalikan oleh metode." 
 ---
 
 ## General
@@ -210,58 +210,63 @@ Metode `ask` kemudian digunakan untuk mengajukan beberapa pertanyaan. Nilai kemb
 
 ###  code snipet 1 - Membuat Metode Sederhana
 Code: 
+```
 > def sayHello  
 >   puts 'Hello, Ruby!'  
 > end 
 > 
 > sayHello
-
+```
 Output: 
 > Hello, Ruby!
 
 ###  code snipet 2 - Metode dengan Parameter
 Code: 
+```
 > def greet name  
 >   puts 'Hello, ' + name + '!'  
 > end  
 > 
 > greet 'Ren"
-
+```
 Output: 
 > Hello, Ren!
 
 ###  code snipet 3 - Menghitug Luas Persegi
 Code: 
+```
 > def squareArea side  
 >   side * side  
 > end  
 > 
 > puts squareArea 5
-
+```
 Output: 
 > 25 
 
 ###  code snipet 4 - Menggunakan Variabel Lokal
 Code: 
+```
 > def doubleNumber number  
 >   result = number * 3  
 >   puts result  
 > end  
 > 
 > doubelNumber 9
-
+```
 Output:
 > 27
  
 ###  code snipet 5 - Mengembalikan Nilai dari Metode
 Code: 
+```
 > def addNumbers a, b  
 >   a + b  
 > end
 > 
 > result = addNumbers 20 + 5  
 > puts result
-
+```
 Output: 
 > 25
 
@@ -286,7 +291,10 @@ Chapter 8 membahas cara membuat metode sendiri menggunakan `def` dan `end`. Meto
 
 
 ## Compability
-Metode merupakan fitur bawaan Ruby sehingga dapat digunakan langsung tanpa pustaka tambahan. Metode dapat dipanggil dalam berbagai program Ruby dan digunakan bersama fitur lain seperti variabel, array, serta perulangan. 
+| Aspect |	Description |
+| Built-in Features	| Metode merupakan fitur bawaan Ruby sehingga dapat digunakan tanpa pustaka tambahan |
+| Program Usage |	Metode dapat dipanggil dalam berbagai program Ruby |
+| Other Features	| Metode dapat digunakan bersama fitur lain seperti variabel, array, dan perulangan |
 
 
 ## Reference
