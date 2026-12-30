@@ -337,6 +337,7 @@ Chapter 9 membahas konsep kelas dan objek dalam Ruby. Materi mencakup penggunaan
 
 ## Compability
 | Aspect |	Description |
+| --- | --- |
 | Built-in Features |	Kelas merupakan fitur bawaan Ruby yang dapat digunakan tanpa pustaka tambahan |
 | Operating System |	Kelas dapat digunakan pada berbagai sistem operasi yang mendukung Ruby, seperti Windows, macOS, dan Linux |
 | Other Features	| Kelas dapat digunakan bersama fitur Ruby lainnya, seperti array, hash, metode, dan variabel |
