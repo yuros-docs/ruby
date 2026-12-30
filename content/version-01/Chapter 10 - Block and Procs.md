@@ -381,6 +381,7 @@ Chapter 10 membahas block dan proc sebagai cara untuk mengelompokkan serta menja
 
 ## Compability
 | Aspect |	Description |
+| --- | --- |
 | Built-in Features	| Block dan proc merupakan fitur bawaan Ruby yang dapat digunakan tanpa memasang pustaka tambahan |
 | Other Features | Keduanya dapat digunakan bersama metode, iterator, array, dan kelas Ruby lainnya |
 | Operating System	| Fitur ini dapat digunakan pada sistem operasi yang mendukung Ruby |
